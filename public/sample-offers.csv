@@ -1,0 +1,13 @@
+# PartsBench sample price import
+# Columns: shop,slug,mpn,price,inStock,url
+# - price is in USD dollars (e.g. 479.00), NOT cents
+# - match a product by "slug" OR "mpn" (leave the other blank)
+# - inStock: true/false
+# Lines starting with # are ignored.
+shop,slug,mpn,price,inStock,url
+DemoTech,amd-ryzen-7-9800x3d,,479.00,true,https://example.com/demotech/amd-ryzen-7-9800x3d
+ByteHub,amd-ryzen-7-9800x3d,,489.50,true,https://example.com/bytehub/amd-ryzen-7-9800x3d
+PrimeRigs,amd-ryzen-7-9800x3d,,499.00,false,https://example.com/primerigs/amd-ryzen-7-9800x3d
+DemoTech,rtx-5070,,549.00,true,https://example.com/demotech/rtx-5070
+ByteHub,,100-100000910WOF,359.00,true,https://example.com/bytehub/ryzen-7800x3d
+DemoTech,samsung-990-pro-1tb,,109.99,true,https://example.com/demotech/samsung-990-pro-1tb

@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+*.db
+*.db-journal
+.env
+.env*.local
+next-env.d.ts
+prisma/dev.db
+prisma/dev.db-journal

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360">
+  <rect width="480" height="360" rx="28" fill="#DBEAFE"/>
+  <rect x="28" y="28" width="424" height="304" rx="20" fill="#ffffff" opacity="0.72"/>
+  <rect x="44" y="44" width="120" height="36" rx="18" fill="#2563EB"/>
+  <text x="104" y="68" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">CPU</text>
+  <text x="44" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#2563EB">AMD</text>
+  <text x="44" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#1E3A8A">AMD Ryzen 7 7700X</text>
+  <text x="44" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1E3A8A">AM5 · 105W</text>
+</svg>
