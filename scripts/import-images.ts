@@ -1,12 +1,16 @@
+/**
+ * Regenerate product placeholder cards / optional remote images into data/catalog.json.
+ * Usage: npx tsx scripts/import-images.ts [--cards]
+ */
 import { importProductImages } from "../lib/import-images";
-import { prisma } from "../lib/prisma";
 
-importProductImages({ skipRemote: process.argv.includes("--cards") })
+const cardsOnly = process.argv.includes("--cards");
+
+importProductImages({ skipRemote: cardsOnly })
   .then((summary) => {
-    console.log("Image import finished", summary);
+    console.log(summary);
   })
   .catch((error) => {
     console.error(error);
-    process.exitCode = 1;
-  })
-  .finally(() => prisma.$disconnect());
+    process.exit(1);
+  });

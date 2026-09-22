@@ -1,8 +1,7 @@
-import { cookies } from "next/headers";
 import { notFound } from "next/navigation";
 import { ALL_CATEGORIES, BUILDER_CATEGORIES, parseSpec, type CategorySlug } from "@/lib/types";
-import { getProductsByCategory, cheapestOffer } from "@/lib/queries";
-import { prisma } from "@/lib/prisma";
+import { getProductsByCategory, cheapestOffer, readBuildList } from "@/lib/queries";
+import { findProductById, loadCatalog } from "@/lib/catalog";
 import { itemsFromListItems, productFitsBuild, type CompatItem } from "@/lib/compat";
 import { ProductBrowser, type BrowseRow } from "@/components/ProductBrowser";
 
@@ -17,16 +16,27 @@ export default async function CategoryPage({
   const data = await getProductsByCategory(slug);
   if (!data) notFound();
 
-  // Load the current build so we can flag which products fit.
-  const listId = (await cookies()).get("pb_list")?.value;
-  const list = listId
-    ? await prisma.buildList.findUnique({
-        where: { id: listId },
-        include: { items: { include: { product: true } } },
-      })
-    : null;
-  const currentItems: CompatItem[] = list ? itemsFromListItems(list.items) : [];
-  // Only core components participate in compatibility checks; peripherals don't.
+  const list = await readBuildList();
+  const catalog = loadCatalog();
+  const currentItems: CompatItem[] = list
+    ? itemsFromListItems(
+        list.items
+          .map((item) => {
+            const product = findProductById(item.productId, catalog);
+            if (!product) return null;
+            return {
+              qty: item.qty,
+              product: {
+                categoryId: product.categoryId,
+                name: product.name,
+                spec: product.spec,
+              },
+            };
+          })
+          .filter((x): x is NonNullable<typeof x> => x != null),
+      )
+    : [];
+
   const isCore = BUILDER_CATEGORIES.some((c) => c.slug === slug);
   const hasBuild = currentItems.length > 0 && isCore;
 

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getListWithProducts, cheapestOffer } from "@/lib/queries";
+import { getSharedListWithProducts, cheapestOffer } from "@/lib/queries";
 import { formatMoney } from "@/lib/money";
 import { ALL_CATEGORIES, BUILDER_CATEGORIES } from "@/lib/types";
 import { CompatBar } from "@/components/CompatBar";
@@ -14,7 +14,7 @@ export default async function SharedListPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const data = await getListWithProducts(id);
+  const data = await getSharedListWithProducts(id);
   if (!data) notFound();
 
   const grouped: Record<string, typeof data.list.items> = {};
@@ -34,7 +34,7 @@ export default async function SharedListPage({
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="text-3xl font-semibold tracking-tight">Shared part list</h1>
-          <p className="mt-1 font-mono text-sm text-muted">/list/{id}</p>
+          <p className="mt-1 text-sm text-muted">Permalink build (no database required)</p>
         </div>
         <form action={copySharedList.bind(null, id)}>
           <button className="btn btn-primary">Copy to my builder</button>
@@ -57,7 +57,6 @@ export default async function SharedListPage({
             {ALL_CATEGORIES.map((category) => {
               const rows = grouped[category.slug] ?? [];
               if (rows.length === 0) {
-                // Core parts always show as a placeholder; optional peripherals are hidden when empty.
                 if (!coreSlugs.has(category.slug)) return null;
                 return (
                   <tr key={category.slug} className="border-t border-line">

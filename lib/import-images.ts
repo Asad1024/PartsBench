@@ -1,9 +1,9 @@
 import { mkdir, writeFile } from "fs/promises";
 import path from "path";
-import { prisma } from "./prisma";
 import { productCardSvg } from "./product-card";
 import { fetchIcecatProduct, icecatConfigured } from "./icecat";
 import { parseSpec } from "./types";
+import { invalidateCatalogCache, loadCatalog, saveCatalog } from "./catalog";
 
 const UA = "PartsBench/1.0 (PC builder demo; local import)";
 
@@ -71,11 +71,11 @@ export async function importProductImages(options?: { skipRemote?: boolean }) {
   const outDir = path.join(process.cwd(), "public", "products");
   await mkdir(outDir, { recursive: true });
 
-  const products = await prisma.product.findMany();
+  const catalog = loadCatalog();
   const summary = { cards: 0, wiki: 0, icecat: 0, remoteErrors: 0 };
   const skipRemote = options?.skipRemote ?? process.env.SKIP_REMOTE === "1";
 
-  for (const product of products) {
+  for (const product of catalog.products) {
     const cardSvg = productCardSvg({
       name: product.name,
       brand: product.brand,
@@ -84,16 +84,11 @@ export async function importProductImages(options?: { skipRemote?: boolean }) {
     });
     const cardName = `${product.id}.svg`;
     await writeFile(path.join(outDir, cardName), cardSvg, "utf8");
-    await prisma.product.update({
-      where: { id: product.id },
-      data: { imageUrl: `/products/${cardName}` },
-    });
+    product.imageUrl = `/products/${cardName}`;
     summary.cards += 1;
 
     if (skipRemote) continue;
 
-    // Remote lookups may fail (offline, blocked host, rate limits). Never let a
-    // network error abort the whole import — the placeholder card is already saved.
     try {
       let remote: string | null = null;
 
@@ -114,10 +109,7 @@ export async function importProductImages(options?: { skipRemote?: boolean }) {
           const ext = extensionFor(file.type, remote);
           const filename = `${product.id}.${ext}`;
           await writeFile(path.join(outDir, filename), file.buffer);
-          await prisma.product.update({
-            where: { id: product.id },
-            data: { imageUrl: `/products/${filename}` },
-          });
+          product.imageUrl = `/products/${filename}`;
           await new Promise((resolve) => setTimeout(resolve, 150));
         }
       }
@@ -126,5 +118,7 @@ export async function importProductImages(options?: { skipRemote?: boolean }) {
     }
   }
 
+  saveCatalog(catalog);
+  invalidateCatalogCache();
   return summary;
 }

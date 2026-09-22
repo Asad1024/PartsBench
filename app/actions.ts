@@ -1,100 +1,83 @@
 "use server";
 
 import { randomUUID } from "crypto";
-import { cookies } from "next/headers";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { prisma } from "@/lib/prisma";
 import { isSingleInstance, parseSpec, type CategorySlug } from "@/lib/types";
-import { cheapestOffer } from "@/lib/queries";
+import {
+  cheapestOffer,
+  getOrCreateBuildList,
+  writeBuildList,
+} from "@/lib/queries";
+import {
+  decodeShare,
+  findProductById,
+  loadCatalog,
+  withShops,
+  type BuildListItem,
+} from "@/lib/catalog";
 import { itemsFromListItems, productFitsBuild, type CompatItem } from "@/lib/compat";
-
-const COOKIE = "pb_list";
 
 function newId() {
   return randomUUID();
 }
 
-export async function getOrCreateListId() {
-  const store = await cookies();
-  const existing = store.get(COOKIE)?.value;
-  if (existing) {
-    const found = await prisma.buildList.findUnique({ where: { id: existing } });
-    if (found) return found.id;
-  }
-
-  const created = await prisma.buildList.create({ data: { id: newId() } });
-  store.set(COOKIE, created.id, { path: "/", httpOnly: true, sameSite: "lax" });
-  return created.id;
-}
-
 export async function addPartToList(productId: string): Promise<void> {
-  const product = await prisma.product.findUnique({ where: { id: productId } });
+  const product = findProductById(productId);
   if (!product) return;
 
-  const listId = await getOrCreateListId();
+  const list = await getOrCreateBuildList();
 
   if (isSingleInstance(product.categoryId)) {
-    // Only one of these per build — swap out anything already selected.
-    await prisma.listItem.deleteMany({ where: { listId, categoryId: product.categoryId } });
-    await prisma.listItem.create({
-      data: {
-        id: newId(),
-        listId,
-        productId: product.id,
-        categoryId: product.categoryId,
-      },
+    list.items = list.items.filter((i) => i.categoryId !== product.categoryId);
+    list.items.push({
+      id: newId(),
+      productId: product.id,
+      categoryId: product.categoryId,
+      qty: 1,
     });
   } else {
-    const existing = await prisma.listItem.findFirst({
-      where: { listId, categoryId: product.categoryId, productId: product.id },
-    });
-
+    const existing = list.items.find(
+      (i) => i.categoryId === product.categoryId && i.productId === product.id,
+    );
     if (existing) {
-      await prisma.listItem.update({
-        where: { id: existing.id },
-        data: { qty: existing.qty + 1 },
-      });
+      existing.qty = Math.min(existing.qty + 1, 99);
     } else {
-      await prisma.listItem.create({
-        data: {
-          id: newId(),
-          listId,
-          productId: product.id,
-          categoryId: product.categoryId,
-        },
+      list.items.push({
+        id: newId(),
+        productId: product.id,
+        categoryId: product.categoryId,
+        qty: 1,
       });
     }
   }
 
-  await prisma.buildList.update({ where: { id: listId }, data: { updatedAt: new Date() } });
-
+  await writeBuildList(list);
   revalidatePath("/");
-  revalidatePath(`/list/${listId}`);
   redirect("/");
 }
 
 export async function setItemQty(itemId: string, qty: number): Promise<void> {
-  const listId = await getOrCreateListId();
-  const item = await prisma.listItem.findFirst({ where: { id: itemId, listId } });
+  const list = await getOrCreateBuildList();
+  const item = list.items.find((i) => i.id === itemId);
   if (!item) return;
 
   if (qty <= 0) {
-    await prisma.listItem.delete({ where: { id: item.id } });
+    list.items = list.items.filter((i) => i.id !== itemId);
   } else {
-    await prisma.listItem.update({ where: { id: item.id }, data: { qty: Math.min(qty, 99) } });
+    item.qty = Math.min(qty, 99);
   }
+  await writeBuildList(list);
   revalidatePath("/");
 }
 
 export async function removeItem(itemId: string): Promise<void> {
-  const listId = await getOrCreateListId();
-  await prisma.listItem.deleteMany({ where: { id: itemId, listId } });
+  const list = await getOrCreateBuildList();
+  list.items = list.items.filter((i) => i.id !== itemId);
+  await writeBuildList(list);
   revalidatePath("/");
 }
 
-// Order chosen so earlier picks constrain later ones sensibly
-// (CPU/board first, PSU/case last once power draw & GPU size are known).
 const AUTO_ORDER: CategorySlug[] = [
   "cpu",
   "motherboard",
@@ -107,30 +90,28 @@ const AUTO_ORDER: CategorySlug[] = [
 ];
 
 export async function autoCompleteBuild(): Promise<void> {
-  const listId = await getOrCreateListId();
-  const list = await prisma.buildList.findUnique({
-    where: { id: listId },
-    include: { items: { include: { product: true } } },
-  });
-
-  const present = new Set((list?.items ?? []).map((i) => i.categoryId));
+  const list = await getOrCreateBuildList();
+  const catalog = loadCatalog();
+  const present = new Set(list.items.map((i) => i.categoryId));
   const missing = AUTO_ORDER.filter((c) => !present.has(c));
   if (missing.length === 0) {
     redirect("/");
   }
 
-  // Running compatibility context that grows as we add parts.
-  const current: CompatItem[] = list ? itemsFromListItems(list.items) : [];
+  const current: CompatItem[] = itemsFromListItems(
+    list.items.map((item) => {
+      const product = findProductById(item.productId, catalog)!;
+      return {
+        qty: item.qty,
+        product: { categoryId: product.categoryId, name: product.name, spec: product.spec },
+      };
+    }).filter((row) => row.product),
+  );
 
   for (const categoryId of missing) {
-    const products = await prisma.product.findMany({
-      where: { categoryId },
-      include: { offers: true },
-    });
-
-    // Sort by cheapest in-stock price ascending.
-    const ranked = products
-      .map((product) => ({ product, offer: cheapestOffer(product.offers) }))
+    const ranked = catalog.products
+      .filter((p) => p.categoryId === categoryId)
+      .map((product) => ({ product, offer: cheapestOffer(withShops(product, catalog).offers) }))
       .filter((r) => r.offer)
       .sort((a, b) => {
         const aStock = a.offer!.inStock ? 0 : 1;
@@ -141,7 +122,6 @@ export async function autoCompleteBuild(): Promise<void> {
 
     if (ranked.length === 0) continue;
 
-    // Prefer the cheapest option that keeps the build compatible; fall back to cheapest.
     const pick =
       ranked.find(
         (r) =>
@@ -153,8 +133,11 @@ export async function autoCompleteBuild(): Promise<void> {
           }).compatible,
       ) ?? ranked[0];
 
-    await prisma.listItem.create({
-      data: { id: newId(), listId, productId: pick.product.id, categoryId },
+    list.items.push({
+      id: newId(),
+      productId: pick.product.id,
+      categoryId,
+      qty: 1,
     });
     current.push({
       categoryId,
@@ -164,41 +147,28 @@ export async function autoCompleteBuild(): Promise<void> {
     });
   }
 
-  await prisma.buildList.update({ where: { id: listId }, data: { updatedAt: new Date() } });
+  await writeBuildList(list);
   revalidatePath("/");
   redirect("/");
 }
 
 export async function startNewList(): Promise<void> {
-  const store = await cookies();
-  const created = await prisma.buildList.create({ data: { id: newId() } });
-  store.set(COOKIE, created.id, { path: "/", httpOnly: true, sameSite: "lax" });
+  await writeBuildList({ id: newId(), items: [] });
   revalidatePath("/");
 }
 
-export async function copySharedList(sourceId: string): Promise<void> {
-  const source = await prisma.buildList.findUnique({
-    where: { id: sourceId },
-    include: { items: true },
-  });
-  if (!source) return;
+export async function copySharedList(token: string): Promise<void> {
+  const decoded = decodeShare(token);
+  if (!decoded) return;
 
-  const created = await prisma.buildList.create({
-    data: {
-      id: newId(),
-      items: {
-        create: source.items.map((item) => ({
-          id: newId(),
-          productId: item.productId,
-          categoryId: item.categoryId,
-          qty: item.qty,
-        })),
-      },
-    },
-  });
+  const items: BuildListItem[] = decoded.map((item) => ({
+    id: newId(),
+    productId: item.productId,
+    categoryId: item.categoryId,
+    qty: item.qty,
+  }));
 
-  const store = await cookies();
-  store.set(COOKIE, created.id, { path: "/", httpOnly: true, sameSite: "lax" });
+  await writeBuildList({ id: newId(), items });
   revalidatePath("/");
   redirect("/");
 }

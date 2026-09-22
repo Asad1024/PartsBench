@@ -7,7 +7,7 @@ import { formatMoney } from "@/lib/money";
 import { PriceTable } from "@/components/PriceTable";
 import { addPartToList } from "@/app/actions";
 
-export const revalidate = 300;
+export const dynamic = "force-dynamic";
 
 const SPEC_LABELS: Record<string, string> = {
   socket: "Socket",

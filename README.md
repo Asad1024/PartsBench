@@ -2,35 +2,43 @@
 
 A PCPartPicker-style PC build planner: pick parts, get real-time **compatibility checks**, estimate wattage, compare sample shop prices, and share your build.
 
-Built with **Next.js 15 (App Router, RSC + Server Actions)**, **Prisma + SQLite**, and **Tailwind CSS**.
+Built with **Next.js 15 (App Router, RSC + Server Actions)**, a **JSON catalog** (no hosted database required), and **Tailwind CSS**.
 
 ## Features
 
-- **16 categories / 150+ parts** — core components (CPU, cooler, motherboard, memory, storage, GPU, case, PSU) plus peripherals & extras (OS, monitor, case fans, keyboard, mouse, headset, speakers, webcam).
-- **Compatibility engine** — CPU↔socket, memory type, cooler↔socket & cooling capacity, case form factor, GPU length, RAM slots/capacity, storage M.2/SATA, PSU PCIe connectors, and AIO radiator fit.
+- **16 categories / 150+ parts** — core components plus peripherals & extras.
+- **Compatibility engine** — socket, memory, cooler, case, GPU length, RAM slots, storage, PSU connectors, radiator fit.
 - **Wattage estimate** with recommended PSU sizing.
-- **Compatibility-aware browsing** — "Compatible / Won't fit" badges and a "compatible only" filter.
-- **Auto-pick** — one click fills every empty core slot with the cheapest compatible part.
-- **Shareable builds** via permalink, multi-quantity items, and single-instance swap.
-- **Admin import** — CSV price import and product image refresh.
-- **Honest data enrichment** — live Wikidata/Wikipedia summaries where available, spec-derived fallbacks otherwise.
+- **Compatibility-aware browsing** and **Auto-pick**.
+- **Shareable builds** encoded in the URL (no server DB).
+- **Admin import** — CSV prices / image refresh (writes `data/catalog.json` locally).
 
-## Getting started
+## Data (no DATABASE_URL)
+
+Product data lives in **`data/catalog.json`**. Build lists are stored in an HTTP-only cookie; share links encode the parts in the URL.
 
 ```bash
 npm install
-cp .env.example .env   # then set ADMIN_PASSWORD and DATABASE_URL
-npm run db:push        # create the SQLite schema
-npm run db:seed        # seed products, shops, and offers
+cp .env.example .env   # set ADMIN_PASSWORD (no database URL needed)
+npm run data:seed      # writes data/catalog.json + placeholder SVGs
 npm run dev            # http://localhost:3000
 ```
 
+## Deploy on Vercel
+
+1. Push this repo.
+2. In Vercel → Environment Variables, set only:
+   - `ADMIN_PASSWORD` (required for `/admin`)
+   - optional Icecat credentials
+3. **Do not set `DATABASE_URL`** — it is unused.
+4. Deploy. The seeded `data/catalog.json` ships with the app.
+
+> Admin CSV/image imports update the JSON file on disk. On Vercel’s read-only filesystem those writes won’t persist across deploys — re-seed locally and redeploy, or keep imports for local use.
+
 ## Scripts
 
-- `npm run dev` — start the dev server
-- `npm run build` / `npm start` — production build & serve
-- `npm run db:seed` — seed the database
-- `npm run data:enrich` — enrich products with live summaries (Wikidata/Wikipedia)
-- `npm test` — run the compatibility engine unit tests
+- `npm run data:seed` — regenerate `data/catalog.json`
+- `npm run data:enrich` — live Wikidata/Wikipedia summaries into the catalog
+- `npm test` — compatibility unit tests
 
 > Prices are sample/demo data for illustration, not live retailer quotes.
