@@ -1,6 +1,6 @@
 "use server";
 
-import { revalidatePath, revalidateTag } from "next/cache";
+import { revalidatePath } from "next/cache";
 import { importOfferCsv } from "@/lib/import-offers";
 import { importProductImages } from "@/lib/import-images";
 import { icecatConfigured } from "@/lib/icecat";
@@ -14,16 +14,15 @@ export async function uploadOffersCsv(formData: FormData) {
   }
   const text = await file.text();
   const result = await importOfferCsv(text);
-  revalidateTag("offers");
-  revalidateTag("products");
   revalidatePath("/");
+  revalidatePath("/products");
   return result;
 }
 
 export async function runImageImport() {
   await assertAdmin();
   const result = await importProductImages();
-  revalidateTag("products");
   revalidatePath("/");
+  revalidatePath("/products");
   return { ...result, icecatReady: icecatConfigured() };
 }

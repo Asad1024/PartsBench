@@ -1,0 +1,4934 @@
+{
+  "categories": [
+    {
+      "id": "cpu",
+      "slug": "cpu",
+      "name": "CPU",
+      "sortOrder": 1
+    },
+    {
+      "id": "cooler",
+      "slug": "cooler",
+      "name": "CPU Cooler",
+      "sortOrder": 2
+    },
+    {
+      "id": "motherboard",
+      "slug": "motherboard",
+      "name": "Motherboard",
+      "sortOrder": 3
+    },
+    {
+      "id": "memory",
+      "slug": "memory",
+      "name": "Memory",
+      "sortOrder": 4
+    },
+    {
+      "id": "storage",
+      "slug": "storage",
+      "name": "Storage",
+      "sortOrder": 5
+    },
+    {
+      "id": "gpu",
+      "slug": "gpu",
+      "name": "Video Card",
+      "sortOrder": 6
+    },
+    {
+      "id": "case",
+      "slug": "case",
+      "name": "Case",
+      "sortOrder": 7
+    },
+    {
+      "id": "psu",
+      "slug": "psu",
+      "name": "Power Supply",
+      "sortOrder": 8
+    },
+    {
+      "id": "os",
+      "slug": "os",
+      "name": "Operating System",
+      "sortOrder": 9
+    },
+    {
+      "id": "monitor",
+      "slug": "monitor",
+      "name": "Monitor",
+      "sortOrder": 10
+    },
+    {
+      "id": "fans",
+      "slug": "fans",
+      "name": "Case Fans",
+      "sortOrder": 11
+    },
+    {
+      "id": "keyboard",
+      "slug": "keyboard",
+      "name": "Keyboard",
+      "sortOrder": 12
+    },
+    {
+      "id": "mouse",
+      "slug": "mouse",
+      "name": "Mouse",
+      "sortOrder": 13
+    },
+    {
+      "id": "headset",
+      "slug": "headset",
+      "name": "Headset",
+      "sortOrder": 14
+    },
+    {
+      "id": "speakers",
+      "slug": "speakers",
+      "name": "Speakers",
+      "sortOrder": 15
+    },
+    {
+      "id": "webcam",
+      "slug": "webcam",
+      "name": "Webcam",
+      "sortOrder": 16
+    }
+  ],
+  "shops": [
+    {
+      "id": "demotech",
+      "slug": "demotech",
+      "name": "DemoTech"
+    },
+    {
+      "id": "bytehub",
+      "slug": "bytehub",
+      "name": "ByteHub"
+    },
+    {
+      "id": "pakrigs",
+      "slug": "pakrigs",
+      "name": "PrimeRigs"
+    }
+  ],
+  "products": [
+    {
+      "id": "amd-ryzen-7-9800x3d",
+      "slug": "amd-ryzen-7-9800x3d",
+      "name": "AMD Ryzen 7 9800X3D",
+      "brand": "AMD",
+      "mpn": "100-1000001084WOF",
+      "imageUrl": "/products/amd-ryzen-7-9800x3d.svg",
+      "spec": "{\"socket\":\"AM5\",\"cores\":8,\"threads\":16,\"boostGhz\":5.2,\"tdp\":120}",
+      "categoryId": "cpu",
+      "offers": [
+        {
+          "id": "amd-ryzen-7-9800x3d-demotech",
+          "shopId": "demotech",
+          "priceCents": 76333,
+          "inStock": true,
+          "url": "https://example.com/demotech/amd-ryzen-7-9800x3d"
+        },
+        {
+          "id": "amd-ryzen-7-9800x3d-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 78000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/amd-ryzen-7-9800x3d"
+        },
+        {
+          "id": "amd-ryzen-7-9800x3d-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 80333,
+          "inStock": false,
+          "url": "https://example.com/pakrigs/amd-ryzen-7-9800x3d"
+        }
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-7800x3d",
+      "slug": "amd-ryzen-7-7800x3d",
+      "name": "AMD Ryzen 7 7800X3D",
+      "brand": "AMD",
+      "mpn": "100-100000910WOF",
+      "imageUrl": "/products/amd-ryzen-7-7800x3d.svg",
+      "spec": "{\"socket\":\"AM5\",\"cores\":8,\"threads\":16,\"boostGhz\":5,\"tdp\":120}",
+      "categoryId": "cpu",
+      "offers": [
+        {
+          "id": "amd-ryzen-7-7800x3d-demotech",
+          "shopId": "demotech",
+          "priceCents": 66000,
+          "inStock": true,
+          "url": "https://example.com/demotech/amd-ryzen-7-7800x3d"
+        },
+        {
+          "id": "amd-ryzen-7-7800x3d-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 68000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/amd-ryzen-7-7800x3d"
+        },
+        {
+          "id": "amd-ryzen-7-7800x3d-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 69667,
+          "inStock": false,
+          "url": "https://example.com/pakrigs/amd-ryzen-7-7800x3d"
+        }
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-9600x",
+      "slug": "amd-ryzen-5-9600x",
+      "name": "AMD Ryzen 5 9600X",
+      "brand": "AMD",
+      "mpn": "100-100001405BOX",
+      "imageUrl": "/products/amd-ryzen-5-9600x.svg",
+      "spec": "{\"socket\":\"AM5\",\"cores\":6,\"threads\":12,\"boostGhz\":5.4,\"tdp\":65}",
+      "categoryId": "cpu",
+      "offers": [
+        {
+          "id": "amd-ryzen-5-9600x-demotech",
+          "shopId": "demotech",
+          "priceCents": 39667,
+          "inStock": true,
+          "url": "https://example.com/demotech/amd-ryzen-5-9600x"
+        },
+        {
+          "id": "amd-ryzen-5-9600x-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 41000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/amd-ryzen-5-9600x"
+        },
+        {
+          "id": "amd-ryzen-5-9600x-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 42000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/amd-ryzen-5-9600x"
+        }
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-7600x",
+      "slug": "amd-ryzen-5-7600x",
+      "name": "AMD Ryzen 5 7600X",
+      "brand": "AMD",
+      "mpn": "100-100000593WOF",
+      "imageUrl": "/products/amd-ryzen-5-7600x.svg",
+      "spec": "{\"socket\":\"AM5\",\"cores\":6,\"threads\":12,\"boostGhz\":5.3,\"tdp\":105}",
+      "categoryId": "cpu",
+      "offers": [
+        {
+          "id": "amd-ryzen-5-7600x-demotech",
+          "shopId": "demotech",
+          "priceCents": 36333,
+          "inStock": true,
+          "url": "https://example.com/demotech/amd-ryzen-5-7600x"
+        },
+        {
+          "id": "amd-ryzen-5-7600x-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 37333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/amd-ryzen-5-7600x"
+        },
+        {
+          "id": "amd-ryzen-5-7600x-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 38667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/amd-ryzen-5-7600x"
+        }
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-7700x",
+      "slug": "amd-ryzen-7-7700x",
+      "name": "AMD Ryzen 7 7700X",
+      "brand": "AMD",
+      "mpn": "100-100000591WOF",
+      "imageUrl": "/products/amd-ryzen-7-7700x.svg",
+      "spec": "{\"socket\":\"AM5\",\"cores\":8,\"threads\":16,\"boostGhz\":5.4,\"tdp\":105}",
+      "categoryId": "cpu",
+      "offers": [
+        {
+          "id": "amd-ryzen-7-7700x-demotech",
+          "shopId": "demotech",
+          "priceCents": 49667,
+          "inStock": true,
+          "url": "https://example.com/demotech/amd-ryzen-7-7700x"
+        },
+        {
+          "id": "amd-ryzen-7-7700x-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 51333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/amd-ryzen-7-7700x"
+        },
+        {
+          "id": "amd-ryzen-7-7700x-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 53000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/amd-ryzen-7-7700x"
+        }
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-9950x3d",
+      "slug": "amd-ryzen-9-9950x3d",
+      "name": "AMD Ryzen 9 9950X3D",
+      "brand": "AMD",
+      "mpn": "100-100001405WOF",
+      "imageUrl": "/products/amd-ryzen-9-9950x3d.svg",
+      "spec": "{\"socket\":\"AM5\",\"cores\":16,\"threads\":32,\"boostGhz\":5.7,\"tdp\":170}",
+      "categoryId": "cpu",
+      "offers": [
+        {
+          "id": "amd-ryzen-9-9950x3d-demotech",
+          "shopId": "demotech",
+          "priceCents": 116333,
+          "inStock": true,
+          "url": "https://example.com/demotech/amd-ryzen-9-9950x3d"
+        },
+        {
+          "id": "amd-ryzen-9-9950x3d-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 119333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/amd-ryzen-9-9950x3d"
+        },
+        {
+          "id": "amd-ryzen-9-9950x3d-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 121667,
+          "inStock": false,
+          "url": "https://example.com/pakrigs/amd-ryzen-9-9950x3d"
+        }
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-5600",
+      "slug": "amd-ryzen-5-5600",
+      "name": "AMD Ryzen 5 5600",
+      "brand": "AMD",
+      "mpn": "100-100000927BOX",
+      "imageUrl": "/products/amd-ryzen-5-5600.svg",
+      "spec": "{\"socket\":\"AM4\",\"cores\":6,\"threads\":12,\"boostGhz\":4.4,\"tdp\":65}",
+      "categoryId": "cpu",
+      "offers": [
+        {
+          "id": "amd-ryzen-5-5600-demotech",
+          "shopId": "demotech",
+          "priceCents": 13000,
+          "inStock": true,
+          "url": "https://example.com/demotech/amd-ryzen-5-5600"
+        },
+        {
+          "id": "amd-ryzen-5-5600-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 13667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/amd-ryzen-5-5600"
+        },
+        {
+          "id": "amd-ryzen-5-5600-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 14333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/amd-ryzen-5-5600"
+        }
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-5500",
+      "slug": "amd-ryzen-5-5500",
+      "name": "AMD Ryzen 5 5500",
+      "brand": "AMD",
+      "mpn": "100-100000457BOX",
+      "imageUrl": "/products/amd-ryzen-5-5500.svg",
+      "spec": "{\"socket\":\"AM4\",\"cores\":6,\"threads\":12,\"boostGhz\":4.2,\"tdp\":65}",
+      "categoryId": "cpu",
+      "offers": [
+        {
+          "id": "amd-ryzen-5-5500-demotech",
+          "shopId": "demotech",
+          "priceCents": 9667,
+          "inStock": true,
+          "url": "https://example.com/demotech/amd-ryzen-5-5500"
+        },
+        {
+          "id": "amd-ryzen-5-5500-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 10333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/amd-ryzen-5-5500"
+        },
+        {
+          "id": "amd-ryzen-5-5500-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 11000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/amd-ryzen-5-5500"
+        }
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-5700x",
+      "slug": "amd-ryzen-7-5700x",
+      "name": "AMD Ryzen 7 5700X",
+      "brand": "AMD",
+      "mpn": "100-100000926BOX",
+      "imageUrl": "/products/amd-ryzen-7-5700x.svg",
+      "spec": "{\"socket\":\"AM4\",\"cores\":8,\"threads\":16,\"boostGhz\":4.6,\"tdp\":65}",
+      "categoryId": "cpu",
+      "offers": [
+        {
+          "id": "amd-ryzen-7-5700x-demotech",
+          "shopId": "demotech",
+          "priceCents": 18000,
+          "inStock": true,
+          "url": "https://example.com/demotech/amd-ryzen-7-5700x"
+        },
+        {
+          "id": "amd-ryzen-7-5700x-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 18667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/amd-ryzen-7-5700x"
+        },
+        {
+          "id": "amd-ryzen-7-5700x-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 19667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/amd-ryzen-7-5700x"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-ultra-7-265k",
+      "slug": "intel-core-ultra-7-265k",
+      "name": "Intel Core Ultra 7 265K",
+      "brand": "Intel",
+      "mpn": "BX80768265K",
+      "imageUrl": "/products/intel-core-ultra-7-265k.svg",
+      "spec": "{\"socket\":\"LGA1851\",\"cores\":20,\"threads\":20,\"boostGhz\":5.5,\"tdp\":125}",
+      "categoryId": "cpu",
+      "offers": [
+        {
+          "id": "intel-core-ultra-7-265k-demotech",
+          "shopId": "demotech",
+          "priceCents": 63000,
+          "inStock": true,
+          "url": "https://example.com/demotech/intel-core-ultra-7-265k"
+        },
+        {
+          "id": "intel-core-ultra-7-265k-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 64667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/intel-core-ultra-7-265k"
+        },
+        {
+          "id": "intel-core-ultra-7-265k-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 66333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/intel-core-ultra-7-265k"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-ultra-5-245k",
+      "slug": "intel-core-ultra-5-245k",
+      "name": "Intel Core Ultra 5 245K",
+      "brand": "Intel",
+      "mpn": "BX80768245K",
+      "imageUrl": "/products/intel-core-ultra-5-245k.svg",
+      "spec": "{\"socket\":\"LGA1851\",\"cores\":14,\"threads\":14,\"boostGhz\":5.2,\"tdp\":125}",
+      "categoryId": "cpu",
+      "offers": [
+        {
+          "id": "intel-core-ultra-5-245k-demotech",
+          "shopId": "demotech",
+          "priceCents": 49667,
+          "inStock": true,
+          "url": "https://example.com/demotech/intel-core-ultra-5-245k"
+        },
+        {
+          "id": "intel-core-ultra-5-245k-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 51000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/intel-core-ultra-5-245k"
+        },
+        {
+          "id": "intel-core-ultra-5-245k-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 52667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/intel-core-ultra-5-245k"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i7-14700k",
+      "slug": "intel-core-i7-14700k",
+      "name": "Intel Core i7-14700K",
+      "brand": "Intel",
+      "mpn": "BX8071514700K",
+      "imageUrl": "/products/intel-core-i7-14700k.svg",
+      "spec": "{\"socket\":\"LGA1700\",\"cores\":20,\"threads\":28,\"boostGhz\":5.6,\"tdp\":125}",
+      "categoryId": "cpu",
+      "offers": [
+        {
+          "id": "intel-core-i7-14700k-demotech",
+          "shopId": "demotech",
+          "priceCents": 56333,
+          "inStock": true,
+          "url": "https://example.com/demotech/intel-core-i7-14700k"
+        },
+        {
+          "id": "intel-core-i7-14700k-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 58000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/intel-core-i7-14700k"
+        },
+        {
+          "id": "intel-core-i7-14700k-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 59667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/intel-core-i7-14700k"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-14600k",
+      "slug": "intel-core-i5-14600k",
+      "name": "Intel Core i5-14600K",
+      "brand": "Intel",
+      "mpn": "BX8071514600K",
+      "imageUrl": "/products/intel-core-i5-14600k.svg",
+      "spec": "{\"socket\":\"LGA1700\",\"cores\":14,\"threads\":20,\"boostGhz\":5.3,\"tdp\":125}",
+      "categoryId": "cpu",
+      "offers": [
+        {
+          "id": "intel-core-i5-14600k-demotech",
+          "shopId": "demotech",
+          "priceCents": 43000,
+          "inStock": true,
+          "url": "https://example.com/demotech/intel-core-i5-14600k"
+        },
+        {
+          "id": "intel-core-i5-14600k-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 44333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/intel-core-i5-14600k"
+        },
+        {
+          "id": "intel-core-i5-14600k-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 46000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/intel-core-i5-14600k"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i5-12400f",
+      "slug": "intel-core-i5-12400f",
+      "name": "Intel Core i5-12400F",
+      "brand": "Intel",
+      "mpn": "BX8071512400F",
+      "imageUrl": "/products/intel-core-i5-12400f.svg",
+      "spec": "{\"socket\":\"LGA1700\",\"cores\":6,\"threads\":12,\"boostGhz\":4.4,\"tdp\":65}",
+      "categoryId": "cpu",
+      "offers": [
+        {
+          "id": "intel-core-i5-12400f-demotech",
+          "shopId": "demotech",
+          "priceCents": 16333,
+          "inStock": true,
+          "url": "https://example.com/demotech/intel-core-i5-12400f"
+        },
+        {
+          "id": "intel-core-i5-12400f-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 17333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/intel-core-i5-12400f"
+        },
+        {
+          "id": "intel-core-i5-12400f-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 18000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/intel-core-i5-12400f"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-i3-12100f",
+      "slug": "intel-core-i3-12100f",
+      "name": "Intel Core i3-12100F",
+      "brand": "Intel",
+      "mpn": "BX8071512100F",
+      "imageUrl": "/products/intel-core-i3-12100f.svg",
+      "spec": "{\"socket\":\"LGA1700\",\"cores\":4,\"threads\":8,\"boostGhz\":4.3,\"tdp\":58}",
+      "categoryId": "cpu",
+      "offers": [
+        {
+          "id": "intel-core-i3-12100f-demotech",
+          "shopId": "demotech",
+          "priceCents": 9333,
+          "inStock": true,
+          "url": "https://example.com/demotech/intel-core-i3-12100f"
+        },
+        {
+          "id": "intel-core-i3-12100f-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 10000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/intel-core-i3-12100f"
+        },
+        {
+          "id": "intel-core-i3-12100f-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 10667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/intel-core-i3-12100f"
+        }
+      ]
+    },
+    {
+      "id": "thermalright-peerless-assassin",
+      "slug": "thermalright-peerless-assassin",
+      "name": "Thermalright Peerless Assassin 120 SE",
+      "brand": "Thermalright",
+      "imageUrl": "/products/thermalright-peerless-assassin.svg",
+      "spec": "{\"type\":\"Air\",\"sockets\":[\"AM4\",\"AM5\",\"LGA1700\",\"LGA1851\"],\"coolerWatts\":220}",
+      "categoryId": "cooler",
+      "offers": [
+        {
+          "id": "thermalright-peerless-assassin-demotech",
+          "shopId": "demotech",
+          "priceCents": 3667,
+          "inStock": true,
+          "url": "https://example.com/demotech/thermalright-peerless-assassin"
+        },
+        {
+          "id": "thermalright-peerless-assassin-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 4167,
+          "inStock": true,
+          "url": "https://example.com/bytehub/thermalright-peerless-assassin"
+        },
+        {
+          "id": "thermalright-peerless-assassin-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 4500,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/thermalright-peerless-assassin"
+        }
+      ]
+    },
+    {
+      "id": "thermalright-assassin-x",
+      "slug": "thermalright-assassin-x",
+      "name": "Thermalright Assassin X 120 Refined SE",
+      "brand": "Thermalright",
+      "imageUrl": "/products/thermalright-assassin-x.svg",
+      "spec": "{\"type\":\"Air\",\"sockets\":[\"AM4\",\"AM5\",\"LGA1700\"],\"coolerWatts\":180}",
+      "categoryId": "cooler",
+      "offers": [
+        {
+          "id": "thermalright-assassin-x-demotech",
+          "shopId": "demotech",
+          "priceCents": 2333,
+          "inStock": true,
+          "url": "https://example.com/demotech/thermalright-assassin-x"
+        },
+        {
+          "id": "thermalright-assassin-x-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 2667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/thermalright-assassin-x"
+        },
+        {
+          "id": "thermalright-assassin-x-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 3000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/thermalright-assassin-x"
+        }
+      ]
+    },
+    {
+      "id": "noctua-nh-d15",
+      "slug": "noctua-nh-d15",
+      "name": "Noctua NH-D15 chromax.black",
+      "brand": "Noctua",
+      "imageUrl": "/products/noctua-nh-d15.svg",
+      "spec": "{\"type\":\"Air\",\"sockets\":[\"AM4\",\"AM5\",\"LGA1700\",\"LGA1851\"],\"coolerWatts\":250}",
+      "categoryId": "cooler",
+      "offers": [
+        {
+          "id": "noctua-nh-d15-demotech",
+          "shopId": "demotech",
+          "priceCents": 10667,
+          "inStock": true,
+          "url": "https://example.com/demotech/noctua-nh-d15"
+        },
+        {
+          "id": "noctua-nh-d15-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 11167,
+          "inStock": true,
+          "url": "https://example.com/bytehub/noctua-nh-d15"
+        },
+        {
+          "id": "noctua-nh-d15-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 11667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/noctua-nh-d15"
+        }
+      ]
+    },
+    {
+      "id": "noctua-nh-u12s",
+      "slug": "noctua-nh-u12s",
+      "name": "Noctua NH-U12S chromax.black",
+      "brand": "Noctua",
+      "imageUrl": "/products/noctua-nh-u12s.svg",
+      "spec": "{\"type\":\"Air\",\"sockets\":[\"AM4\",\"AM5\",\"LGA1700\",\"LGA1851\"],\"coolerWatts\":180}",
+      "categoryId": "cooler",
+      "offers": [
+        {
+          "id": "noctua-nh-u12s-demotech",
+          "shopId": "demotech",
+          "priceCents": 7333,
+          "inStock": true,
+          "url": "https://example.com/demotech/noctua-nh-u12s"
+        },
+        {
+          "id": "noctua-nh-u12s-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 7667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/noctua-nh-u12s"
+        },
+        {
+          "id": "noctua-nh-u12s-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 8167,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/noctua-nh-u12s"
+        }
+      ]
+    },
+    {
+      "id": "deepcool-ak620",
+      "slug": "deepcool-ak620",
+      "name": "DeepCool AK620 Digital",
+      "brand": "DeepCool",
+      "imageUrl": "/products/deepcool-ak620.svg",
+      "spec": "{\"type\":\"Air\",\"sockets\":[\"AM4\",\"AM5\",\"LGA1700\",\"LGA1851\"],\"coolerWatts\":260}",
+      "categoryId": "cooler",
+      "offers": [
+        {
+          "id": "deepcool-ak620-demotech",
+          "shopId": "demotech",
+          "priceCents": 6000,
+          "inStock": true,
+          "url": "https://example.com/demotech/deepcool-ak620"
+        },
+        {
+          "id": "deepcool-ak620-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 6333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/deepcool-ak620"
+        },
+        {
+          "id": "deepcool-ak620-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 6833,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/deepcool-ak620"
+        }
+      ]
+    },
+    {
+      "id": "cooler-master-hyper-212",
+      "slug": "cooler-master-hyper-212",
+      "name": "Cooler Master Hyper 212 Black",
+      "brand": "Cooler Master",
+      "imageUrl": "/products/cooler-master-hyper-212.svg",
+      "spec": "{\"type\":\"Air\",\"sockets\":[\"AM4\",\"AM5\",\"LGA1700\"],\"coolerWatts\":150}",
+      "categoryId": "cooler",
+      "offers": [
+        {
+          "id": "cooler-master-hyper-212-demotech",
+          "shopId": "demotech",
+          "priceCents": 3167,
+          "inStock": true,
+          "url": "https://example.com/demotech/cooler-master-hyper-212"
+        },
+        {
+          "id": "cooler-master-hyper-212-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 3500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/cooler-master-hyper-212"
+        },
+        {
+          "id": "cooler-master-hyper-212-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 3833,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/cooler-master-hyper-212"
+        }
+      ]
+    },
+    {
+      "id": "arctic-liquid-freezer-iii-360",
+      "slug": "arctic-liquid-freezer-iii-360",
+      "name": "ARCTIC Liquid Freezer III 360",
+      "brand": "ARCTIC",
+      "imageUrl": "/products/arctic-liquid-freezer-iii-360.svg",
+      "spec": "{\"type\":\"AIO 360mm\",\"sockets\":[\"AM4\",\"AM5\",\"LGA1700\",\"LGA1851\"],\"coolerWatts\":300,\"radiatorMm\":360}",
+      "categoryId": "cooler",
+      "offers": [
+        {
+          "id": "arctic-liquid-freezer-iii-360-demotech",
+          "shopId": "demotech",
+          "priceCents": 13000,
+          "inStock": true,
+          "url": "https://example.com/demotech/arctic-liquid-freezer-iii-360"
+        },
+        {
+          "id": "arctic-liquid-freezer-iii-360-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 13667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/arctic-liquid-freezer-iii-360"
+        },
+        {
+          "id": "arctic-liquid-freezer-iii-360-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 14333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/arctic-liquid-freezer-iii-360"
+        }
+      ]
+    },
+    {
+      "id": "nzxt-kraken-360",
+      "slug": "nzxt-kraken-360",
+      "name": "NZXT Kraken 360 RGB",
+      "brand": "NZXT",
+      "imageUrl": "/products/nzxt-kraken-360.svg",
+      "spec": "{\"type\":\"AIO 360mm\",\"sockets\":[\"AM4\",\"AM5\",\"LGA1700\",\"LGA1851\"],\"coolerWatts\":300,\"radiatorMm\":360}",
+      "categoryId": "cooler",
+      "offers": [
+        {
+          "id": "nzxt-kraken-360-demotech",
+          "shopId": "demotech",
+          "priceCents": 17333,
+          "inStock": true,
+          "url": "https://example.com/demotech/nzxt-kraken-360"
+        },
+        {
+          "id": "nzxt-kraken-360-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 18167,
+          "inStock": true,
+          "url": "https://example.com/bytehub/nzxt-kraken-360"
+        },
+        {
+          "id": "nzxt-kraken-360-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 19000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/nzxt-kraken-360"
+        }
+      ]
+    },
+    {
+      "id": "corsair-h150i",
+      "slug": "corsair-h150i",
+      "name": "Corsair iCUE H150i ELITE LCD",
+      "brand": "Corsair",
+      "imageUrl": "/products/corsair-h150i.svg",
+      "spec": "{\"type\":\"AIO 360mm\",\"sockets\":[\"AM4\",\"AM5\",\"LGA1700\",\"LGA1851\"],\"coolerWatts\":300,\"radiatorMm\":360}",
+      "categoryId": "cooler",
+      "offers": [
+        {
+          "id": "corsair-h150i-demotech",
+          "shopId": "demotech",
+          "priceCents": 23000,
+          "inStock": true,
+          "url": "https://example.com/demotech/corsair-h150i"
+        },
+        {
+          "id": "corsair-h150i-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 24000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/corsair-h150i"
+        },
+        {
+          "id": "corsair-h150i-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 25000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/corsair-h150i"
+        }
+      ]
+    },
+    {
+      "id": "id-cooling-se-224",
+      "slug": "id-cooling-se-224",
+      "name": "ID-COOLING SE-224-XTS",
+      "brand": "ID-COOLING",
+      "imageUrl": "/products/id-cooling-se-224.svg",
+      "spec": "{\"type\":\"Air\",\"sockets\":[\"AM4\",\"AM5\",\"LGA1700\"],\"coolerWatts\":180}",
+      "categoryId": "cooler",
+      "offers": [
+        {
+          "id": "id-cooling-se-224-demotech",
+          "shopId": "demotech",
+          "priceCents": 2167,
+          "inStock": true,
+          "url": "https://example.com/demotech/id-cooling-se-224"
+        },
+        {
+          "id": "id-cooling-se-224-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 2500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/id-cooling-se-224"
+        },
+        {
+          "id": "id-cooling-se-224-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 2833,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/id-cooling-se-224"
+        }
+      ]
+    },
+    {
+      "id": "msi-b850-tomahawk",
+      "slug": "msi-b850-tomahawk",
+      "name": "MSI MAG B850 Tomahawk WiFi",
+      "brand": "MSI",
+      "imageUrl": "/products/msi-b850-tomahawk.svg",
+      "spec": "{\"socket\":\"AM5\",\"memoryType\":\"DDR5\",\"formFactor\":\"ATX\",\"memorySlots\":4,\"maxMemoryGb\":256,\"m2Slots\":3,\"sataPorts\":4}",
+      "categoryId": "motherboard",
+      "offers": [
+        {
+          "id": "msi-b850-tomahawk-demotech",
+          "shopId": "demotech",
+          "priceCents": 26333,
+          "inStock": true,
+          "url": "https://example.com/demotech/msi-b850-tomahawk"
+        },
+        {
+          "id": "msi-b850-tomahawk-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 27333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/msi-b850-tomahawk"
+        },
+        {
+          "id": "msi-b850-tomahawk-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 28333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/msi-b850-tomahawk"
+        }
+      ]
+    },
+    {
+      "id": "gigabyte-b650-eagle",
+      "slug": "gigabyte-b650-eagle",
+      "name": "Gigabyte B650 Eagle AX",
+      "brand": "Gigabyte",
+      "imageUrl": "/products/gigabyte-b650-eagle.svg",
+      "spec": "{\"socket\":\"AM5\",\"memoryType\":\"DDR5\",\"formFactor\":\"ATX\",\"memorySlots\":4,\"maxMemoryGb\":192,\"m2Slots\":2,\"sataPorts\":4}",
+      "categoryId": "motherboard",
+      "offers": [
+        {
+          "id": "gigabyte-b650-eagle-demotech",
+          "shopId": "demotech",
+          "priceCents": 17333,
+          "inStock": true,
+          "url": "https://example.com/demotech/gigabyte-b650-eagle"
+        },
+        {
+          "id": "gigabyte-b650-eagle-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 18167,
+          "inStock": true,
+          "url": "https://example.com/bytehub/gigabyte-b650-eagle"
+        },
+        {
+          "id": "gigabyte-b650-eagle-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 19000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/gigabyte-b650-eagle"
+        }
+      ]
+    },
+    {
+      "id": "asus-tuf-b650-plus",
+      "slug": "asus-tuf-b650-plus",
+      "name": "ASUS TUF Gaming B650-PLUS WIFI",
+      "brand": "ASUS",
+      "imageUrl": "/products/asus-tuf-b650-plus.svg",
+      "spec": "{\"socket\":\"AM5\",\"memoryType\":\"DDR5\",\"formFactor\":\"ATX\",\"memorySlots\":4,\"maxMemoryGb\":192,\"m2Slots\":3,\"sataPorts\":4}",
+      "categoryId": "motherboard",
+      "offers": [
+        {
+          "id": "asus-tuf-b650-plus-demotech",
+          "shopId": "demotech",
+          "priceCents": 20333,
+          "inStock": true,
+          "url": "https://example.com/demotech/asus-tuf-b650-plus"
+        },
+        {
+          "id": "asus-tuf-b650-plus-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 21333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/asus-tuf-b650-plus"
+        },
+        {
+          "id": "asus-tuf-b650-plus-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 22333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/asus-tuf-b650-plus"
+        }
+      ]
+    },
+    {
+      "id": "asrock-b650m-pro-rs",
+      "slug": "asrock-b650m-pro-rs",
+      "name": "ASRock B650M Pro RS WiFi",
+      "brand": "ASRock",
+      "imageUrl": "/products/asrock-b650m-pro-rs.svg",
+      "spec": "{\"socket\":\"AM5\",\"memoryType\":\"DDR5\",\"formFactor\":\"Micro-ATX\",\"memorySlots\":4,\"maxMemoryGb\":128,\"m2Slots\":2,\"sataPorts\":4}",
+      "categoryId": "motherboard",
+      "offers": [
+        {
+          "id": "asrock-b650m-pro-rs-demotech",
+          "shopId": "demotech",
+          "priceCents": 16000,
+          "inStock": true,
+          "url": "https://example.com/demotech/asrock-b650m-pro-rs"
+        },
+        {
+          "id": "asrock-b650m-pro-rs-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 16667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/asrock-b650m-pro-rs"
+        },
+        {
+          "id": "asrock-b650m-pro-rs-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 17667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/asrock-b650m-pro-rs"
+        }
+      ]
+    },
+    {
+      "id": "msi-x870-tomahawk",
+      "slug": "msi-x870-tomahawk",
+      "name": "MSI MAG X870 Tomahawk WiFi",
+      "brand": "MSI",
+      "imageUrl": "/products/msi-x870-tomahawk.svg",
+      "spec": "{\"socket\":\"AM5\",\"memoryType\":\"DDR5\",\"formFactor\":\"ATX\",\"memorySlots\":4,\"maxMemoryGb\":256,\"m2Slots\":3,\"sataPorts\":4}",
+      "categoryId": "motherboard",
+      "offers": [
+        {
+          "id": "msi-x870-tomahawk-demotech",
+          "shopId": "demotech",
+          "priceCents": 33000,
+          "inStock": true,
+          "url": "https://example.com/demotech/msi-x870-tomahawk"
+        },
+        {
+          "id": "msi-x870-tomahawk-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 34333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/msi-x870-tomahawk"
+        },
+        {
+          "id": "msi-x870-tomahawk-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 35667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/msi-x870-tomahawk"
+        }
+      ]
+    },
+    {
+      "id": "gigabyte-b550m-ds3h",
+      "slug": "gigabyte-b550m-ds3h",
+      "name": "Gigabyte B550M DS3H",
+      "brand": "Gigabyte",
+      "imageUrl": "/products/gigabyte-b550m-ds3h.svg",
+      "spec": "{\"socket\":\"AM4\",\"memoryType\":\"DDR4\",\"formFactor\":\"Micro-ATX\",\"memorySlots\":4,\"maxMemoryGb\":128,\"m2Slots\":2,\"sataPorts\":4}",
+      "categoryId": "motherboard",
+      "offers": [
+        {
+          "id": "gigabyte-b550m-ds3h-demotech",
+          "shopId": "demotech",
+          "priceCents": 8667,
+          "inStock": true,
+          "url": "https://example.com/demotech/gigabyte-b550m-ds3h"
+        },
+        {
+          "id": "gigabyte-b550m-ds3h-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 9167,
+          "inStock": true,
+          "url": "https://example.com/bytehub/gigabyte-b550m-ds3h"
+        },
+        {
+          "id": "gigabyte-b550m-ds3h-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 9667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/gigabyte-b550m-ds3h"
+        }
+      ]
+    },
+    {
+      "id": "msi-b550-tomahawk",
+      "slug": "msi-b550-tomahawk",
+      "name": "MSI MAG B550 Tomahawk",
+      "brand": "MSI",
+      "imageUrl": "/products/msi-b550-tomahawk.svg",
+      "spec": "{\"socket\":\"AM4\",\"memoryType\":\"DDR4\",\"formFactor\":\"ATX\",\"memorySlots\":4,\"maxMemoryGb\":128,\"m2Slots\":2,\"sataPorts\":6}",
+      "categoryId": "motherboard",
+      "offers": [
+        {
+          "id": "msi-b550-tomahawk-demotech",
+          "shopId": "demotech",
+          "priceCents": 13000,
+          "inStock": true,
+          "url": "https://example.com/demotech/msi-b550-tomahawk"
+        },
+        {
+          "id": "msi-b550-tomahawk-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 13667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/msi-b550-tomahawk"
+        },
+        {
+          "id": "msi-b550-tomahawk-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 14333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/msi-b550-tomahawk"
+        }
+      ]
+    },
+    {
+      "id": "asus-prime-b550m-k",
+      "slug": "asus-prime-b550m-k",
+      "name": "ASUS Prime B550M-K",
+      "brand": "ASUS",
+      "imageUrl": "/products/asus-prime-b550m-k.svg",
+      "spec": "{\"socket\":\"AM4\",\"memoryType\":\"DDR4\",\"formFactor\":\"Micro-ATX\",\"memorySlots\":4,\"maxMemoryGb\":128,\"m2Slots\":1,\"sataPorts\":4}",
+      "categoryId": "motherboard",
+      "offers": [
+        {
+          "id": "asus-prime-b550m-k-demotech",
+          "shopId": "demotech",
+          "priceCents": 8000,
+          "inStock": true,
+          "url": "https://example.com/demotech/asus-prime-b550m-k"
+        },
+        {
+          "id": "asus-prime-b550m-k-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 8500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/asus-prime-b550m-k"
+        },
+        {
+          "id": "asus-prime-b550m-k-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 9000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/asus-prime-b550m-k"
+        }
+      ]
+    },
+    {
+      "id": "msi-z790-tomahawk",
+      "slug": "msi-z790-tomahawk",
+      "name": "MSI MAG Z790 Tomahawk WiFi",
+      "brand": "MSI",
+      "imageUrl": "/products/msi-z790-tomahawk.svg",
+      "spec": "{\"socket\":\"LGA1700\",\"memoryType\":\"DDR5\",\"formFactor\":\"ATX\",\"memorySlots\":4,\"maxMemoryGb\":192,\"m2Slots\":4,\"sataPorts\":6}",
+      "categoryId": "motherboard",
+      "offers": [
+        {
+          "id": "msi-z790-tomahawk-demotech",
+          "shopId": "demotech",
+          "priceCents": 29667,
+          "inStock": true,
+          "url": "https://example.com/demotech/msi-z790-tomahawk"
+        },
+        {
+          "id": "msi-z790-tomahawk-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 31000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/msi-z790-tomahawk"
+        },
+        {
+          "id": "msi-z790-tomahawk-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 32333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/msi-z790-tomahawk"
+        }
+      ]
+    },
+    {
+      "id": "gigabyte-b760m-ds3h",
+      "slug": "gigabyte-b760m-ds3h",
+      "name": "Gigabyte B760M DS3H AX",
+      "brand": "Gigabyte",
+      "imageUrl": "/products/gigabyte-b760m-ds3h.svg",
+      "spec": "{\"socket\":\"LGA1700\",\"memoryType\":\"DDR5\",\"formFactor\":\"Micro-ATX\",\"memorySlots\":4,\"maxMemoryGb\":192,\"m2Slots\":2,\"sataPorts\":4}",
+      "categoryId": "motherboard",
+      "offers": [
+        {
+          "id": "gigabyte-b760m-ds3h-demotech",
+          "shopId": "demotech",
+          "priceCents": 14000,
+          "inStock": true,
+          "url": "https://example.com/demotech/gigabyte-b760m-ds3h"
+        },
+        {
+          "id": "gigabyte-b760m-ds3h-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 14833,
+          "inStock": true,
+          "url": "https://example.com/bytehub/gigabyte-b760m-ds3h"
+        },
+        {
+          "id": "gigabyte-b760m-ds3h-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 15667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/gigabyte-b760m-ds3h"
+        }
+      ]
+    },
+    {
+      "id": "asrock-b760m-pro-rs",
+      "slug": "asrock-b760m-pro-rs",
+      "name": "ASRock B760M Pro RS",
+      "brand": "ASRock",
+      "imageUrl": "/products/asrock-b760m-pro-rs.svg",
+      "spec": "{\"socket\":\"LGA1700\",\"memoryType\":\"DDR4\",\"formFactor\":\"Micro-ATX\",\"memorySlots\":4,\"maxMemoryGb\":128,\"m2Slots\":2,\"sataPorts\":4}",
+      "categoryId": "motherboard",
+      "offers": [
+        {
+          "id": "asrock-b760m-pro-rs-demotech",
+          "shopId": "demotech",
+          "priceCents": 12000,
+          "inStock": true,
+          "url": "https://example.com/demotech/asrock-b760m-pro-rs"
+        },
+        {
+          "id": "asrock-b760m-pro-rs-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 12667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/asrock-b760m-pro-rs"
+        },
+        {
+          "id": "asrock-b760m-pro-rs-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 13333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/asrock-b760m-pro-rs"
+        }
+      ]
+    },
+    {
+      "id": "asus-prime-z890-p",
+      "slug": "asus-prime-z890-p",
+      "name": "ASUS Prime Z890-P WIFI",
+      "brand": "ASUS",
+      "imageUrl": "/products/asus-prime-z890-p.svg",
+      "spec": "{\"socket\":\"LGA1851\",\"memoryType\":\"DDR5\",\"formFactor\":\"ATX\",\"memorySlots\":4,\"maxMemoryGb\":256,\"m2Slots\":4,\"sataPorts\":4}",
+      "categoryId": "motherboard",
+      "offers": [
+        {
+          "id": "asus-prime-z890-p-demotech",
+          "shopId": "demotech",
+          "priceCents": 33000,
+          "inStock": true,
+          "url": "https://example.com/demotech/asus-prime-z890-p"
+        },
+        {
+          "id": "asus-prime-z890-p-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 34667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/asus-prime-z890-p"
+        },
+        {
+          "id": "asus-prime-z890-p-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 36333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/asus-prime-z890-p"
+        }
+      ]
+    },
+    {
+      "id": "msi-b860-tomahawk",
+      "slug": "msi-b860-tomahawk",
+      "name": "MSI MAG B860 Tomahawk WiFi",
+      "brand": "MSI",
+      "imageUrl": "/products/msi-b860-tomahawk.svg",
+      "spec": "{\"socket\":\"LGA1851\",\"memoryType\":\"DDR5\",\"formFactor\":\"ATX\",\"memorySlots\":4,\"maxMemoryGb\":256,\"m2Slots\":3,\"sataPorts\":4}",
+      "categoryId": "motherboard",
+      "offers": [
+        {
+          "id": "msi-b860-tomahawk-demotech",
+          "shopId": "demotech",
+          "priceCents": 28667,
+          "inStock": true,
+          "url": "https://example.com/demotech/msi-b860-tomahawk"
+        },
+        {
+          "id": "msi-b860-tomahawk-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 30000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/msi-b860-tomahawk"
+        },
+        {
+          "id": "msi-b860-tomahawk-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 31333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/msi-b860-tomahawk"
+        }
+      ]
+    },
+    {
+      "id": "gigabyte-b860m-eagle",
+      "slug": "gigabyte-b860m-eagle",
+      "name": "Gigabyte B860M Eagle WIFI6E",
+      "brand": "Gigabyte",
+      "imageUrl": "/products/gigabyte-b860m-eagle.svg",
+      "spec": "{\"socket\":\"LGA1851\",\"memoryType\":\"DDR5\",\"formFactor\":\"Micro-ATX\",\"memorySlots\":4,\"maxMemoryGb\":192,\"m2Slots\":2,\"sataPorts\":4}",
+      "categoryId": "motherboard",
+      "offers": [
+        {
+          "id": "gigabyte-b860m-eagle-demotech",
+          "shopId": "demotech",
+          "priceCents": 23000,
+          "inStock": true,
+          "url": "https://example.com/demotech/gigabyte-b860m-eagle"
+        },
+        {
+          "id": "gigabyte-b860m-eagle-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 24000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/gigabyte-b860m-eagle"
+        },
+        {
+          "id": "gigabyte-b860m-eagle-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 25000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/gigabyte-b860m-eagle"
+        }
+      ]
+    },
+    {
+      "id": "asrock-a620m-hdv",
+      "slug": "asrock-a620m-hdv",
+      "name": "ASRock A620M-HDV/M.2",
+      "brand": "ASRock",
+      "imageUrl": "/products/asrock-a620m-hdv.svg",
+      "spec": "{\"socket\":\"AM5\",\"memoryType\":\"DDR5\",\"formFactor\":\"Micro-ATX\",\"memorySlots\":2,\"maxMemoryGb\":96,\"m2Slots\":1,\"sataPorts\":4}",
+      "categoryId": "motherboard",
+      "offers": [
+        {
+          "id": "asrock-a620m-hdv-demotech",
+          "shopId": "demotech",
+          "priceCents": 10667,
+          "inStock": true,
+          "url": "https://example.com/demotech/asrock-a620m-hdv"
+        },
+        {
+          "id": "asrock-a620m-hdv-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 11333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/asrock-a620m-hdv"
+        },
+        {
+          "id": "asrock-a620m-hdv-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 12000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/asrock-a620m-hdv"
+        }
+      ]
+    },
+    {
+      "id": "gskill-32-6000-cl30",
+      "slug": "gskill-32-6000-cl30",
+      "name": "G.Skill Flare X5 32GB (2x16) DDR5-6000 CL30",
+      "brand": "G.Skill",
+      "imageUrl": "/products/gskill-32-6000-cl30.svg",
+      "spec": "{\"memoryType\":\"DDR5\",\"capacity\":\"32GB\",\"speed\":\"6000 CL30\",\"modules\":2,\"capacityGb\":32}",
+      "categoryId": "memory",
+      "offers": [
+        {
+          "id": "gskill-32-6000-cl30-demotech",
+          "shopId": "demotech",
+          "priceCents": 13000,
+          "inStock": true,
+          "url": "https://example.com/demotech/gskill-32-6000-cl30"
+        },
+        {
+          "id": "gskill-32-6000-cl30-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 13667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/gskill-32-6000-cl30"
+        },
+        {
+          "id": "gskill-32-6000-cl30-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 14333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/gskill-32-6000-cl30"
+        }
+      ]
+    },
+    {
+      "id": "gskill-32-6000-cl36",
+      "slug": "gskill-32-6000-cl36",
+      "name": "G.Skill Ripjaws S5 32GB (2x16) DDR5-6000 CL36",
+      "brand": "G.Skill",
+      "imageUrl": "/products/gskill-32-6000-cl36.svg",
+      "spec": "{\"memoryType\":\"DDR5\",\"capacity\":\"32GB\",\"speed\":\"6000 CL36\",\"modules\":2,\"capacityGb\":32}",
+      "categoryId": "memory",
+      "offers": [
+        {
+          "id": "gskill-32-6000-cl36-demotech",
+          "shopId": "demotech",
+          "priceCents": 11333,
+          "inStock": true,
+          "url": "https://example.com/demotech/gskill-32-6000-cl36"
+        },
+        {
+          "id": "gskill-32-6000-cl36-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 12000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/gskill-32-6000-cl36"
+        },
+        {
+          "id": "gskill-32-6000-cl36-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 12667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/gskill-32-6000-cl36"
+        }
+      ]
+    },
+    {
+      "id": "corsair-32-6000",
+      "slug": "corsair-32-6000",
+      "name": "Corsair Vengeance 32GB (2x16) DDR5-6000",
+      "brand": "Corsair",
+      "imageUrl": "/products/corsair-32-6000.svg",
+      "spec": "{\"memoryType\":\"DDR5\",\"capacity\":\"32GB\",\"speed\":\"6000\",\"modules\":2,\"capacityGb\":32}",
+      "categoryId": "memory",
+      "offers": [
+        {
+          "id": "corsair-32-6000-demotech",
+          "shopId": "demotech",
+          "priceCents": 12333,
+          "inStock": true,
+          "url": "https://example.com/demotech/corsair-32-6000"
+        },
+        {
+          "id": "corsair-32-6000-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 13000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/corsair-32-6000"
+        },
+        {
+          "id": "corsair-32-6000-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 13667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/corsair-32-6000"
+        }
+      ]
+    },
+    {
+      "id": "kingston-32-5600",
+      "slug": "kingston-32-5600",
+      "name": "Kingston Fury Beast 32GB (2x16) DDR5-5600",
+      "brand": "Kingston",
+      "imageUrl": "/products/kingston-32-5600.svg",
+      "spec": "{\"memoryType\":\"DDR5\",\"capacity\":\"32GB\",\"speed\":\"5600\",\"modules\":2,\"capacityGb\":32}",
+      "categoryId": "memory",
+      "offers": [
+        {
+          "id": "kingston-32-5600-demotech",
+          "shopId": "demotech",
+          "priceCents": 10333,
+          "inStock": true,
+          "url": "https://example.com/demotech/kingston-32-5600"
+        },
+        {
+          "id": "kingston-32-5600-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 11000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/kingston-32-5600"
+        },
+        {
+          "id": "kingston-32-5600-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 11667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/kingston-32-5600"
+        }
+      ]
+    },
+    {
+      "id": "teamgroup-32-6000",
+      "slug": "teamgroup-32-6000",
+      "name": "Teamgroup T-Create 32GB (2x16) DDR5-6000",
+      "brand": "Teamgroup",
+      "imageUrl": "/products/teamgroup-32-6000.svg",
+      "spec": "{\"memoryType\":\"DDR5\",\"capacity\":\"32GB\",\"speed\":\"6000\",\"modules\":2,\"capacityGb\":32}",
+      "categoryId": "memory",
+      "offers": [
+        {
+          "id": "teamgroup-32-6000-demotech",
+          "shopId": "demotech",
+          "priceCents": 10000,
+          "inStock": true,
+          "url": "https://example.com/demotech/teamgroup-32-6000"
+        },
+        {
+          "id": "teamgroup-32-6000-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 10667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/teamgroup-32-6000"
+        },
+        {
+          "id": "teamgroup-32-6000-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 11333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/teamgroup-32-6000"
+        }
+      ]
+    },
+    {
+      "id": "gskill-64-6000",
+      "slug": "gskill-64-6000",
+      "name": "G.Skill Flare X5 64GB (2x32) DDR5-6000 CL30",
+      "brand": "G.Skill",
+      "imageUrl": "/products/gskill-64-6000.svg",
+      "spec": "{\"memoryType\":\"DDR5\",\"capacity\":\"64GB\",\"speed\":\"6000 CL30\",\"modules\":2,\"capacityGb\":64}",
+      "categoryId": "memory",
+      "offers": [
+        {
+          "id": "gskill-64-6000-demotech",
+          "shopId": "demotech",
+          "priceCents": 26333,
+          "inStock": true,
+          "url": "https://example.com/demotech/gskill-64-6000"
+        },
+        {
+          "id": "gskill-64-6000-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 27667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/gskill-64-6000"
+        },
+        {
+          "id": "gskill-64-6000-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 29000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/gskill-64-6000"
+        }
+      ]
+    },
+    {
+      "id": "corsair-16-3200",
+      "slug": "corsair-16-3200",
+      "name": "Corsair Vengeance LPX 16GB (2x8) DDR4-3200",
+      "brand": "Corsair",
+      "imageUrl": "/products/corsair-16-3200.svg",
+      "spec": "{\"memoryType\":\"DDR4\",\"capacity\":\"16GB\",\"speed\":\"3200\",\"modules\":2,\"capacityGb\":16}",
+      "categoryId": "memory",
+      "offers": [
+        {
+          "id": "corsair-16-3200-demotech",
+          "shopId": "demotech",
+          "priceCents": 4667,
+          "inStock": true,
+          "url": "https://example.com/demotech/corsair-16-3200"
+        },
+        {
+          "id": "corsair-16-3200-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 5167,
+          "inStock": true,
+          "url": "https://example.com/bytehub/corsair-16-3200"
+        },
+        {
+          "id": "corsair-16-3200-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 5500,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/corsair-16-3200"
+        }
+      ]
+    },
+    {
+      "id": "gskill-32-3600",
+      "slug": "gskill-32-3600",
+      "name": "G.Skill Ripjaws V 32GB (2x16) DDR4-3600",
+      "brand": "G.Skill",
+      "imageUrl": "/products/gskill-32-3600.svg",
+      "spec": "{\"memoryType\":\"DDR4\",\"capacity\":\"32GB\",\"speed\":\"3600\",\"modules\":2,\"capacityGb\":32}",
+      "categoryId": "memory",
+      "offers": [
+        {
+          "id": "gskill-32-3600-demotech",
+          "shopId": "demotech",
+          "priceCents": 7333,
+          "inStock": true,
+          "url": "https://example.com/demotech/gskill-32-3600"
+        },
+        {
+          "id": "gskill-32-3600-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 7833,
+          "inStock": true,
+          "url": "https://example.com/bytehub/gskill-32-3600"
+        },
+        {
+          "id": "gskill-32-3600-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 8333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/gskill-32-3600"
+        }
+      ]
+    },
+    {
+      "id": "kingston-16-3200",
+      "slug": "kingston-16-3200",
+      "name": "Kingston Fury Beast 16GB (2x8) DDR4-3200",
+      "brand": "Kingston",
+      "imageUrl": "/products/kingston-16-3200.svg",
+      "spec": "{\"memoryType\":\"DDR4\",\"capacity\":\"16GB\",\"speed\":\"3200\",\"modules\":2,\"capacityGb\":16}",
+      "categoryId": "memory",
+      "offers": [
+        {
+          "id": "kingston-16-3200-demotech",
+          "shopId": "demotech",
+          "priceCents": 4333,
+          "inStock": true,
+          "url": "https://example.com/demotech/kingston-16-3200"
+        },
+        {
+          "id": "kingston-16-3200-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 4833,
+          "inStock": true,
+          "url": "https://example.com/bytehub/kingston-16-3200"
+        },
+        {
+          "id": "kingston-16-3200-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 5167,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/kingston-16-3200"
+        }
+      ]
+    },
+    {
+      "id": "teamgroup-32-3600",
+      "slug": "teamgroup-32-3600",
+      "name": "Teamgroup T-Force Vulcan 32GB (2x16) DDR4-3600",
+      "brand": "Teamgroup",
+      "imageUrl": "/products/teamgroup-32-3600.svg",
+      "spec": "{\"memoryType\":\"DDR4\",\"capacity\":\"32GB\",\"speed\":\"3600\",\"modules\":2,\"capacityGb\":32}",
+      "categoryId": "memory",
+      "offers": [
+        {
+          "id": "teamgroup-32-3600-demotech",
+          "shopId": "demotech",
+          "priceCents": 6667,
+          "inStock": true,
+          "url": "https://example.com/demotech/teamgroup-32-3600"
+        },
+        {
+          "id": "teamgroup-32-3600-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 7167,
+          "inStock": true,
+          "url": "https://example.com/bytehub/teamgroup-32-3600"
+        },
+        {
+          "id": "teamgroup-32-3600-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 7667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/teamgroup-32-3600"
+        }
+      ]
+    },
+    {
+      "id": "corsair-48-6400",
+      "slug": "corsair-48-6400",
+      "name": "Corsair Vengeance 48GB (2x24) DDR5-6400",
+      "brand": "Corsair",
+      "imageUrl": "/products/corsair-48-6400.svg",
+      "spec": "{\"memoryType\":\"DDR5\",\"capacity\":\"48GB\",\"speed\":\"6400\",\"modules\":2,\"capacityGb\":48}",
+      "categoryId": "memory",
+      "offers": [
+        {
+          "id": "corsair-48-6400-demotech",
+          "shopId": "demotech",
+          "priceCents": 20667,
+          "inStock": true,
+          "url": "https://example.com/demotech/corsair-48-6400"
+        },
+        {
+          "id": "corsair-48-6400-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 21667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/corsair-48-6400"
+        },
+        {
+          "id": "corsair-48-6400-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 22667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/corsair-48-6400"
+        }
+      ]
+    },
+    {
+      "id": "gskill-16-6000",
+      "slug": "gskill-16-6000",
+      "name": "G.Skill Flare X5 16GB (2x8) DDR5-6000 CL32",
+      "brand": "G.Skill",
+      "imageUrl": "/products/gskill-16-6000.svg",
+      "spec": "{\"memoryType\":\"DDR5\",\"capacity\":\"16GB\",\"speed\":\"6000 CL32\",\"modules\":2,\"capacityGb\":16}",
+      "categoryId": "memory",
+      "offers": [
+        {
+          "id": "gskill-16-6000-demotech",
+          "shopId": "demotech",
+          "priceCents": 8000,
+          "inStock": true,
+          "url": "https://example.com/demotech/gskill-16-6000"
+        },
+        {
+          "id": "gskill-16-6000-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 8500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/gskill-16-6000"
+        },
+        {
+          "id": "gskill-16-6000-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 9000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/gskill-16-6000"
+        }
+      ]
+    },
+    {
+      "id": "wd-sn850x-1tb",
+      "slug": "wd-sn850x-1tb",
+      "name": "WD Black SN850X 1TB",
+      "brand": "Western Digital",
+      "imageUrl": "/products/wd-sn850x-1tb.svg",
+      "spec": "{\"type\":\"NVMe\",\"capacity\":\"1TB\"}",
+      "categoryId": "storage",
+      "offers": [
+        {
+          "id": "wd-sn850x-1tb-demotech",
+          "shopId": "demotech",
+          "priceCents": 13000,
+          "inStock": true,
+          "url": "https://example.com/demotech/wd-sn850x-1tb"
+        },
+        {
+          "id": "wd-sn850x-1tb-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 13667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/wd-sn850x-1tb"
+        },
+        {
+          "id": "wd-sn850x-1tb-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 14333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/wd-sn850x-1tb"
+        }
+      ]
+    },
+    {
+      "id": "wd-sn850x-2tb",
+      "slug": "wd-sn850x-2tb",
+      "name": "WD Black SN850X 2TB",
+      "brand": "Western Digital",
+      "imageUrl": "/products/wd-sn850x-2tb.svg",
+      "spec": "{\"type\":\"NVMe\",\"capacity\":\"2TB\"}",
+      "categoryId": "storage",
+      "offers": [
+        {
+          "id": "wd-sn850x-2tb-demotech",
+          "shopId": "demotech",
+          "priceCents": 23000,
+          "inStock": true,
+          "url": "https://example.com/demotech/wd-sn850x-2tb"
+        },
+        {
+          "id": "wd-sn850x-2tb-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 24000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/wd-sn850x-2tb"
+        },
+        {
+          "id": "wd-sn850x-2tb-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 25000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/wd-sn850x-2tb"
+        }
+      ]
+    },
+    {
+      "id": "samsung-990-pro-1tb",
+      "slug": "samsung-990-pro-1tb",
+      "name": "Samsung 990 PRO 1TB",
+      "brand": "Samsung",
+      "imageUrl": "/products/samsung-990-pro-1tb.svg",
+      "spec": "{\"type\":\"NVMe\",\"capacity\":\"1TB\"}",
+      "categoryId": "storage",
+      "offers": [
+        {
+          "id": "samsung-990-pro-1tb-demotech",
+          "shopId": "demotech",
+          "priceCents": 15000,
+          "inStock": true,
+          "url": "https://example.com/demotech/samsung-990-pro-1tb"
+        },
+        {
+          "id": "samsung-990-pro-1tb-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 15667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/samsung-990-pro-1tb"
+        },
+        {
+          "id": "samsung-990-pro-1tb-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 16500,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/samsung-990-pro-1tb"
+        }
+      ]
+    },
+    {
+      "id": "samsung-990-pro-2tb",
+      "slug": "samsung-990-pro-2tb",
+      "name": "Samsung 990 PRO 2TB",
+      "brand": "Samsung",
+      "imageUrl": "/products/samsung-990-pro-2tb.svg",
+      "spec": "{\"type\":\"NVMe\",\"capacity\":\"2TB\"}",
+      "categoryId": "storage",
+      "offers": [
+        {
+          "id": "samsung-990-pro-2tb-demotech",
+          "shopId": "demotech",
+          "priceCents": 26333,
+          "inStock": true,
+          "url": "https://example.com/demotech/samsung-990-pro-2tb"
+        },
+        {
+          "id": "samsung-990-pro-2tb-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 27333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/samsung-990-pro-2tb"
+        },
+        {
+          "id": "samsung-990-pro-2tb-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 28667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/samsung-990-pro-2tb"
+        }
+      ]
+    },
+    {
+      "id": "crucial-t500-1tb",
+      "slug": "crucial-t500-1tb",
+      "name": "Crucial T500 1TB",
+      "brand": "Crucial",
+      "imageUrl": "/products/crucial-t500-1tb.svg",
+      "spec": "{\"type\":\"NVMe\",\"capacity\":\"1TB\"}",
+      "categoryId": "storage",
+      "offers": [
+        {
+          "id": "crucial-t500-1tb-demotech",
+          "shopId": "demotech",
+          "priceCents": 10667,
+          "inStock": true,
+          "url": "https://example.com/demotech/crucial-t500-1tb"
+        },
+        {
+          "id": "crucial-t500-1tb-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 11333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/crucial-t500-1tb"
+        },
+        {
+          "id": "crucial-t500-1tb-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 12000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/crucial-t500-1tb"
+        }
+      ]
+    },
+    {
+      "id": "crucial-p3-plus-1tb",
+      "slug": "crucial-p3-plus-1tb",
+      "name": "Crucial P3 Plus 1TB",
+      "brand": "Crucial",
+      "imageUrl": "/products/crucial-p3-plus-1tb.svg",
+      "spec": "{\"type\":\"NVMe\",\"capacity\":\"1TB\"}",
+      "categoryId": "storage",
+      "offers": [
+        {
+          "id": "crucial-p3-plus-1tb-demotech",
+          "shopId": "demotech",
+          "priceCents": 7333,
+          "inStock": true,
+          "url": "https://example.com/demotech/crucial-p3-plus-1tb"
+        },
+        {
+          "id": "crucial-p3-plus-1tb-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 7833,
+          "inStock": true,
+          "url": "https://example.com/bytehub/crucial-p3-plus-1tb"
+        },
+        {
+          "id": "crucial-p3-plus-1tb-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 8333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/crucial-p3-plus-1tb"
+        }
+      ]
+    },
+    {
+      "id": "kingston-nv3-1tb",
+      "slug": "kingston-nv3-1tb",
+      "name": "Kingston NV3 1TB",
+      "brand": "Kingston",
+      "imageUrl": "/products/kingston-nv3-1tb.svg",
+      "spec": "{\"type\":\"NVMe\",\"capacity\":\"1TB\"}",
+      "categoryId": "storage",
+      "offers": [
+        {
+          "id": "kingston-nv3-1tb-demotech",
+          "shopId": "demotech",
+          "priceCents": 6333,
+          "inStock": true,
+          "url": "https://example.com/demotech/kingston-nv3-1tb"
+        },
+        {
+          "id": "kingston-nv3-1tb-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 6833,
+          "inStock": true,
+          "url": "https://example.com/bytehub/kingston-nv3-1tb"
+        },
+        {
+          "id": "kingston-nv3-1tb-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 7333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/kingston-nv3-1tb"
+        }
+      ]
+    },
+    {
+      "id": "lexar-nm790-2tb",
+      "slug": "lexar-nm790-2tb",
+      "name": "Lexar NM790 2TB",
+      "brand": "Lexar",
+      "imageUrl": "/products/lexar-nm790-2tb.svg",
+      "spec": "{\"type\":\"NVMe\",\"capacity\":\"2TB\"}",
+      "categoryId": "storage",
+      "offers": [
+        {
+          "id": "lexar-nm790-2tb-demotech",
+          "shopId": "demotech",
+          "priceCents": 14000,
+          "inStock": true,
+          "url": "https://example.com/demotech/lexar-nm790-2tb"
+        },
+        {
+          "id": "lexar-nm790-2tb-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 14833,
+          "inStock": true,
+          "url": "https://example.com/bytehub/lexar-nm790-2tb"
+        },
+        {
+          "id": "lexar-nm790-2tb-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 15667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/lexar-nm790-2tb"
+        }
+      ]
+    },
+    {
+      "id": "seagate-barracuda-2tb",
+      "slug": "seagate-barracuda-2tb",
+      "name": "Seagate Barracuda 2TB 7200RPM",
+      "brand": "Seagate",
+      "imageUrl": "/products/seagate-barracuda-2tb.svg",
+      "spec": "{\"type\":\"HDD\",\"capacity\":\"2TB\"}",
+      "categoryId": "storage",
+      "offers": [
+        {
+          "id": "seagate-barracuda-2tb-demotech",
+          "shopId": "demotech",
+          "priceCents": 5333,
+          "inStock": true,
+          "url": "https://example.com/demotech/seagate-barracuda-2tb"
+        },
+        {
+          "id": "seagate-barracuda-2tb-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 5833,
+          "inStock": true,
+          "url": "https://example.com/bytehub/seagate-barracuda-2tb"
+        },
+        {
+          "id": "seagate-barracuda-2tb-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 6333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/seagate-barracuda-2tb"
+        }
+      ]
+    },
+    {
+      "id": "wd-blue-1tb-hdd",
+      "slug": "wd-blue-1tb-hdd",
+      "name": "WD Blue 1TB 7200RPM",
+      "brand": "Western Digital",
+      "imageUrl": "/products/wd-blue-1tb-hdd.svg",
+      "spec": "{\"type\":\"HDD\",\"capacity\":\"1TB\"}",
+      "categoryId": "storage",
+      "offers": [
+        {
+          "id": "wd-blue-1tb-hdd-demotech",
+          "shopId": "demotech",
+          "priceCents": 3667,
+          "inStock": true,
+          "url": "https://example.com/demotech/wd-blue-1tb-hdd"
+        },
+        {
+          "id": "wd-blue-1tb-hdd-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 4000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/wd-blue-1tb-hdd"
+        },
+        {
+          "id": "wd-blue-1tb-hdd-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 4333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/wd-blue-1tb-hdd"
+        }
+      ]
+    },
+    {
+      "id": "samsung-870-evo-1tb",
+      "slug": "samsung-870-evo-1tb",
+      "name": "Samsung 870 EVO 1TB SATA",
+      "brand": "Samsung",
+      "imageUrl": "/products/samsung-870-evo-1tb.svg",
+      "spec": "{\"type\":\"SATA SSD\",\"capacity\":\"1TB\"}",
+      "categoryId": "storage",
+      "offers": [
+        {
+          "id": "samsung-870-evo-1tb-demotech",
+          "shopId": "demotech",
+          "priceCents": 9333,
+          "inStock": true,
+          "url": "https://example.com/demotech/samsung-870-evo-1tb"
+        },
+        {
+          "id": "samsung-870-evo-1tb-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 9833,
+          "inStock": true,
+          "url": "https://example.com/bytehub/samsung-870-evo-1tb"
+        },
+        {
+          "id": "samsung-870-evo-1tb-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 10333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/samsung-870-evo-1tb"
+        }
+      ]
+    },
+    {
+      "id": "wd-sn7100-1tb",
+      "slug": "wd-sn7100-1tb",
+      "name": "WD Blue SN7100 1TB",
+      "brand": "Western Digital",
+      "imageUrl": "/products/wd-sn7100-1tb.svg",
+      "spec": "{\"type\":\"NVMe\",\"capacity\":\"1TB\"}",
+      "categoryId": "storage",
+      "offers": [
+        {
+          "id": "wd-sn7100-1tb-demotech",
+          "shopId": "demotech",
+          "priceCents": 8667,
+          "inStock": true,
+          "url": "https://example.com/demotech/wd-sn7100-1tb"
+        },
+        {
+          "id": "wd-sn7100-1tb-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 9167,
+          "inStock": true,
+          "url": "https://example.com/bytehub/wd-sn7100-1tb"
+        },
+        {
+          "id": "wd-sn7100-1tb-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 9667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/wd-sn7100-1tb"
+        }
+      ]
+    },
+    {
+      "id": "rtx-5090",
+      "slug": "rtx-5090",
+      "name": "NVIDIA GeForce RTX 5090 32GB",
+      "brand": "NVIDIA",
+      "imageUrl": "/products/rtx-5090.svg",
+      "spec": "{\"tdp\":575,\"lengthMm\":304,\"chips\":\"GB202\",\"pcie8pinRequired\":4}",
+      "categoryId": "gpu",
+      "offers": [
+        {
+          "id": "rtx-5090-demotech",
+          "shopId": "demotech",
+          "priceCents": 249667,
+          "inStock": true,
+          "url": "https://example.com/demotech/rtx-5090"
+        },
+        {
+          "id": "rtx-5090-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 256333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/rtx-5090"
+        },
+        {
+          "id": "rtx-5090-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 263000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/rtx-5090"
+        }
+      ]
+    },
+    {
+      "id": "rtx-5080",
+      "slug": "rtx-5080",
+      "name": "NVIDIA GeForce RTX 5080 16GB",
+      "brand": "NVIDIA",
+      "imageUrl": "/products/rtx-5080.svg",
+      "spec": "{\"tdp\":360,\"lengthMm\":304,\"chips\":\"GB203\",\"pcie8pinRequired\":3}",
+      "categoryId": "gpu",
+      "offers": [
+        {
+          "id": "rtx-5080-demotech",
+          "shopId": "demotech",
+          "priceCents": 133000,
+          "inStock": true,
+          "url": "https://example.com/demotech/rtx-5080"
+        },
+        {
+          "id": "rtx-5080-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 138333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/rtx-5080"
+        },
+        {
+          "id": "rtx-5080-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 143000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/rtx-5080"
+        }
+      ]
+    },
+    {
+      "id": "rtx-5070-ti",
+      "slug": "rtx-5070-ti",
+      "name": "NVIDIA GeForce RTX 5070 Ti 16GB",
+      "brand": "NVIDIA",
+      "imageUrl": "/products/rtx-5070-ti.svg",
+      "spec": "{\"tdp\":300,\"lengthMm\":300,\"chips\":\"GB203\",\"pcie8pinRequired\":2}",
+      "categoryId": "gpu",
+      "offers": [
+        {
+          "id": "rtx-5070-ti-demotech",
+          "shopId": "demotech",
+          "priceCents": 96333,
+          "inStock": true,
+          "url": "https://example.com/demotech/rtx-5070-ti"
+        },
+        {
+          "id": "rtx-5070-ti-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 99667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/rtx-5070-ti"
+        },
+        {
+          "id": "rtx-5070-ti-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 103000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/rtx-5070-ti"
+        }
+      ]
+    },
+    {
+      "id": "rtx-5070",
+      "slug": "rtx-5070",
+      "name": "NVIDIA GeForce RTX 5070 12GB",
+      "brand": "NVIDIA",
+      "imageUrl": "/products/rtx-5070.svg",
+      "spec": "{\"tdp\":250,\"lengthMm\":285,\"chips\":\"GB205\",\"pcie8pinRequired\":2}",
+      "categoryId": "gpu",
+      "offers": [
+        {
+          "id": "rtx-5070-demotech",
+          "shopId": "demotech",
+          "priceCents": 73000,
+          "inStock": true,
+          "url": "https://example.com/demotech/rtx-5070"
+        },
+        {
+          "id": "rtx-5070-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 76333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/rtx-5070"
+        },
+        {
+          "id": "rtx-5070-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 79667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/rtx-5070"
+        }
+      ]
+    },
+    {
+      "id": "rtx-5060-ti",
+      "slug": "rtx-5060-ti",
+      "name": "NVIDIA GeForce RTX 5060 Ti 16GB",
+      "brand": "NVIDIA",
+      "imageUrl": "/products/rtx-5060-ti.svg",
+      "spec": "{\"tdp\":180,\"lengthMm\":245,\"chips\":\"GB206\",\"pcie8pinRequired\":1}",
+      "categoryId": "gpu",
+      "offers": [
+        {
+          "id": "rtx-5060-ti-demotech",
+          "shopId": "demotech",
+          "priceCents": 56333,
+          "inStock": true,
+          "url": "https://example.com/demotech/rtx-5060-ti"
+        },
+        {
+          "id": "rtx-5060-ti-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 58667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/rtx-5060-ti"
+        },
+        {
+          "id": "rtx-5060-ti-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 61000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/rtx-5060-ti"
+        }
+      ]
+    },
+    {
+      "id": "rtx-4070-super",
+      "slug": "rtx-4070-super",
+      "name": "NVIDIA GeForce RTX 4070 SUPER 12GB",
+      "brand": "NVIDIA",
+      "imageUrl": "/products/rtx-4070-super.svg",
+      "spec": "{\"tdp\":220,\"lengthMm\":285,\"chips\":\"AD104\",\"pcie8pinRequired\":2}",
+      "categoryId": "gpu",
+      "offers": [
+        {
+          "id": "rtx-4070-super-demotech",
+          "shopId": "demotech",
+          "priceCents": 66333,
+          "inStock": true,
+          "url": "https://example.com/demotech/rtx-4070-super"
+        },
+        {
+          "id": "rtx-4070-super-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 69667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/rtx-4070-super"
+        },
+        {
+          "id": "rtx-4070-super-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 73000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/rtx-4070-super"
+        }
+      ]
+    },
+    {
+      "id": "rtx-4060",
+      "slug": "rtx-4060",
+      "name": "NVIDIA GeForce RTX 4060 8GB",
+      "brand": "NVIDIA",
+      "imageUrl": "/products/rtx-4060.svg",
+      "spec": "{\"tdp\":115,\"lengthMm\":240,\"chips\":\"AD107\",\"pcie8pinRequired\":1}",
+      "categoryId": "gpu",
+      "offers": [
+        {
+          "id": "rtx-4060-demotech",
+          "shopId": "demotech",
+          "priceCents": 36333,
+          "inStock": true,
+          "url": "https://example.com/demotech/rtx-4060"
+        },
+        {
+          "id": "rtx-4060-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 38000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/rtx-4060"
+        },
+        {
+          "id": "rtx-4060-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 39667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/rtx-4060"
+        }
+      ]
+    },
+    {
+      "id": "rx-9070-xt",
+      "slug": "rx-9070-xt",
+      "name": "AMD Radeon RX 9070 XT 16GB",
+      "brand": "AMD",
+      "imageUrl": "/products/rx-9070-xt.svg",
+      "spec": "{\"tdp\":304,\"lengthMm\":295,\"chips\":\"Navi 48\",\"pcie8pinRequired\":3}",
+      "categoryId": "gpu",
+      "offers": [
+        {
+          "id": "rx-9070-xt-demotech",
+          "shopId": "demotech",
+          "priceCents": 83000,
+          "inStock": true,
+          "url": "https://example.com/demotech/rx-9070-xt"
+        },
+        {
+          "id": "rx-9070-xt-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 86333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/rx-9070-xt"
+        },
+        {
+          "id": "rx-9070-xt-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 89667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/rx-9070-xt"
+        }
+      ]
+    },
+    {
+      "id": "rx-9070",
+      "slug": "rx-9070",
+      "name": "AMD Radeon RX 9070 16GB",
+      "brand": "AMD",
+      "imageUrl": "/products/rx-9070.svg",
+      "spec": "{\"tdp\":220,\"lengthMm\":280,\"chips\":\"Navi 48\",\"pcie8pinRequired\":2}",
+      "categoryId": "gpu",
+      "offers": [
+        {
+          "id": "rx-9070-demotech",
+          "shopId": "demotech",
+          "priceCents": 73000,
+          "inStock": true,
+          "url": "https://example.com/demotech/rx-9070"
+        },
+        {
+          "id": "rx-9070-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 75667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/rx-9070"
+        },
+        {
+          "id": "rx-9070-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 78333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/rx-9070"
+        }
+      ]
+    },
+    {
+      "id": "rx-7800-xt",
+      "slug": "rx-7800-xt",
+      "name": "AMD Radeon RX 7800 XT 16GB",
+      "brand": "AMD",
+      "imageUrl": "/products/rx-7800-xt.svg",
+      "spec": "{\"tdp\":263,\"lengthMm\":287,\"chips\":\"Navi 32\",\"pcie8pinRequired\":2}",
+      "categoryId": "gpu",
+      "offers": [
+        {
+          "id": "rx-7800-xt-demotech",
+          "shopId": "demotech",
+          "priceCents": 59667,
+          "inStock": true,
+          "url": "https://example.com/demotech/rx-7800-xt"
+        },
+        {
+          "id": "rx-7800-xt-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 62000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/rx-7800-xt"
+        },
+        {
+          "id": "rx-7800-xt-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 64333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/rx-7800-xt"
+        }
+      ]
+    },
+    {
+      "id": "rx-7600",
+      "slug": "rx-7600",
+      "name": "AMD Radeon RX 7600 8GB",
+      "brand": "AMD",
+      "imageUrl": "/products/rx-7600.svg",
+      "spec": "{\"tdp\":165,\"lengthMm\":204,\"chips\":\"Navi 33\",\"pcie8pinRequired\":1}",
+      "categoryId": "gpu",
+      "offers": [
+        {
+          "id": "rx-7600-demotech",
+          "shopId": "demotech",
+          "priceCents": 29667,
+          "inStock": true,
+          "url": "https://example.com/demotech/rx-7600"
+        },
+        {
+          "id": "rx-7600-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 31333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/rx-7600"
+        },
+        {
+          "id": "rx-7600-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 33000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/rx-7600"
+        }
+      ]
+    },
+    {
+      "id": "rx-6600",
+      "slug": "rx-6600",
+      "name": "AMD Radeon RX 6600 8GB",
+      "brand": "AMD",
+      "imageUrl": "/products/rx-6600.svg",
+      "spec": "{\"tdp\":132,\"lengthMm\":190,\"chips\":\"Navi 23\",\"pcie8pinRequired\":1}",
+      "categoryId": "gpu",
+      "offers": [
+        {
+          "id": "rx-6600-demotech",
+          "shopId": "demotech",
+          "priceCents": 20667,
+          "inStock": true,
+          "url": "https://example.com/demotech/rx-6600"
+        },
+        {
+          "id": "rx-6600-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 22000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/rx-6600"
+        },
+        {
+          "id": "rx-6600-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 23333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/rx-6600"
+        }
+      ]
+    },
+    {
+      "id": "rtx-3060",
+      "slug": "rtx-3060",
+      "name": "NVIDIA GeForce RTX 3060 12GB",
+      "brand": "NVIDIA",
+      "imageUrl": "/products/rtx-3060.svg",
+      "spec": "{\"tdp\":170,\"lengthMm\":242,\"chips\":\"GA106\",\"pcie8pinRequired\":1}",
+      "categoryId": "gpu",
+      "offers": [
+        {
+          "id": "rtx-3060-demotech",
+          "shopId": "demotech",
+          "priceCents": 26333,
+          "inStock": true,
+          "url": "https://example.com/demotech/rtx-3060"
+        },
+        {
+          "id": "rtx-3060-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 28000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/rtx-3060"
+        },
+        {
+          "id": "rtx-3060-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 29667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/rtx-3060"
+        }
+      ]
+    },
+    {
+      "id": "arc-b580",
+      "slug": "arc-b580",
+      "name": "Intel Arc B580 12GB",
+      "brand": "Intel",
+      "imageUrl": "/products/arc-b580.svg",
+      "spec": "{\"tdp\":190,\"lengthMm\":272,\"chips\":\"BMG-G21\",\"pcie8pinRequired\":1}",
+      "categoryId": "gpu",
+      "offers": [
+        {
+          "id": "arc-b580-demotech",
+          "shopId": "demotech",
+          "priceCents": 33000,
+          "inStock": true,
+          "url": "https://example.com/demotech/arc-b580"
+        },
+        {
+          "id": "arc-b580-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 34667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/arc-b580"
+        },
+        {
+          "id": "arc-b580-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 36333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/arc-b580"
+        }
+      ]
+    },
+    {
+      "id": "rtx-5050",
+      "slug": "rtx-5050",
+      "name": "NVIDIA GeForce RTX 5050 8GB",
+      "brand": "NVIDIA",
+      "imageUrl": "/products/rtx-5050.svg",
+      "spec": "{\"tdp\":130,\"lengthMm\":220,\"chips\":\"GB207\",\"pcie8pinRequired\":1}",
+      "categoryId": "gpu",
+      "offers": [
+        {
+          "id": "rtx-5050-demotech",
+          "shopId": "demotech",
+          "priceCents": 29667,
+          "inStock": true,
+          "url": "https://example.com/demotech/rtx-5050"
+        },
+        {
+          "id": "rtx-5050-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 31333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/rtx-5050"
+        },
+        {
+          "id": "rtx-5050-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 33000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/rtx-5050"
+        }
+      ]
+    },
+    {
+      "id": "lian-li-lancool-216",
+      "slug": "lian-li-lancool-216",
+      "name": "Lian Li Lancool 216",
+      "brand": "Lian Li",
+      "imageUrl": "/products/lian-li-lancool-216.svg",
+      "spec": "{\"formFactor\":\"ATX\",\"supportedFormFactors\":[\"ATX\",\"Micro-ATX\",\"Mini-ITX\"],\"maxGpuLengthMm\":392,\"maxRadiatorMm\":360}",
+      "categoryId": "case",
+      "offers": [
+        {
+          "id": "lian-li-lancool-216-demotech",
+          "shopId": "demotech",
+          "priceCents": 13000,
+          "inStock": true,
+          "url": "https://example.com/demotech/lian-li-lancool-216"
+        },
+        {
+          "id": "lian-li-lancool-216-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 13667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/lian-li-lancool-216"
+        },
+        {
+          "id": "lian-li-lancool-216-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 14333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/lian-li-lancool-216"
+        }
+      ]
+    },
+    {
+      "id": "fractal-north",
+      "slug": "fractal-north",
+      "name": "Fractal Design North TG",
+      "brand": "Fractal",
+      "imageUrl": "/products/fractal-north.svg",
+      "spec": "{\"formFactor\":\"ATX\",\"supportedFormFactors\":[\"ATX\",\"Micro-ATX\",\"Mini-ITX\"],\"maxGpuLengthMm\":355,\"maxRadiatorMm\":360}",
+      "categoryId": "case",
+      "offers": [
+        {
+          "id": "fractal-north-demotech",
+          "shopId": "demotech",
+          "priceCents": 16333,
+          "inStock": true,
+          "url": "https://example.com/demotech/fractal-north"
+        },
+        {
+          "id": "fractal-north-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 17333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/fractal-north"
+        },
+        {
+          "id": "fractal-north-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 18333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/fractal-north"
+        }
+      ]
+    },
+    {
+      "id": "nzxt-h5-flow",
+      "slug": "nzxt-h5-flow",
+      "name": "NZXT H5 Flow",
+      "brand": "NZXT",
+      "imageUrl": "/products/nzxt-h5-flow.svg",
+      "spec": "{\"formFactor\":\"ATX\",\"supportedFormFactors\":[\"ATX\",\"Micro-ATX\",\"Mini-ITX\"],\"maxGpuLengthMm\":365,\"maxRadiatorMm\":280}",
+      "categoryId": "case",
+      "offers": [
+        {
+          "id": "nzxt-h5-flow-demotech",
+          "shopId": "demotech",
+          "priceCents": 12000,
+          "inStock": true,
+          "url": "https://example.com/demotech/nzxt-h5-flow"
+        },
+        {
+          "id": "nzxt-h5-flow-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 12667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/nzxt-h5-flow"
+        },
+        {
+          "id": "nzxt-h5-flow-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 13333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/nzxt-h5-flow"
+        }
+      ]
+    },
+    {
+      "id": "corsair-4000d",
+      "slug": "corsair-4000d",
+      "name": "Corsair 4000D Airflow",
+      "brand": "Corsair",
+      "imageUrl": "/products/corsair-4000d.svg",
+      "spec": "{\"formFactor\":\"ATX\",\"supportedFormFactors\":[\"ATX\",\"Micro-ATX\",\"Mini-ITX\"],\"maxGpuLengthMm\":360,\"maxRadiatorMm\":360}",
+      "categoryId": "case",
+      "offers": [
+        {
+          "id": "corsair-4000d-demotech",
+          "shopId": "demotech",
+          "priceCents": 11333,
+          "inStock": true,
+          "url": "https://example.com/demotech/corsair-4000d"
+        },
+        {
+          "id": "corsair-4000d-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 12000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/corsair-4000d"
+        },
+        {
+          "id": "corsair-4000d-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 12667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/corsair-4000d"
+        }
+      ]
+    },
+    {
+      "id": "montech-air-903",
+      "slug": "montech-air-903",
+      "name": "Montech AIR 903 MAX",
+      "brand": "Montech",
+      "imageUrl": "/products/montech-air-903.svg",
+      "spec": "{\"formFactor\":\"ATX\",\"supportedFormFactors\":[\"ATX\",\"Micro-ATX\",\"Mini-ITX\"],\"maxGpuLengthMm\":400,\"maxRadiatorMm\":360}",
+      "categoryId": "case",
+      "offers": [
+        {
+          "id": "montech-air-903-demotech",
+          "shopId": "demotech",
+          "priceCents": 9333,
+          "inStock": true,
+          "url": "https://example.com/demotech/montech-air-903"
+        },
+        {
+          "id": "montech-air-903-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 10000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/montech-air-903"
+        },
+        {
+          "id": "montech-air-903-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 10667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/montech-air-903"
+        }
+      ]
+    },
+    {
+      "id": "deepcool-cc560",
+      "slug": "deepcool-cc560",
+      "name": "DeepCool CC560 V2",
+      "brand": "DeepCool",
+      "imageUrl": "/products/deepcool-cc560.svg",
+      "spec": "{\"formFactor\":\"ATX\",\"supportedFormFactors\":[\"ATX\",\"Micro-ATX\",\"Mini-ITX\"],\"maxGpuLengthMm\":370,\"maxRadiatorMm\":360}",
+      "categoryId": "case",
+      "offers": [
+        {
+          "id": "deepcool-cc560-demotech",
+          "shopId": "demotech",
+          "priceCents": 6333,
+          "inStock": true,
+          "url": "https://example.com/demotech/deepcool-cc560"
+        },
+        {
+          "id": "deepcool-cc560-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 7000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/deepcool-cc560"
+        },
+        {
+          "id": "deepcool-cc560-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 7667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/deepcool-cc560"
+        }
+      ]
+    },
+    {
+      "id": "coolermaster-q300l",
+      "slug": "coolermaster-q300l",
+      "name": "Cooler Master MasterBox Q300L",
+      "brand": "Cooler Master",
+      "imageUrl": "/products/coolermaster-q300l.svg",
+      "spec": "{\"formFactor\":\"Micro-ATX\",\"supportedFormFactors\":[\"Micro-ATX\",\"Mini-ITX\"],\"maxGpuLengthMm\":360,\"maxRadiatorMm\":240}",
+      "categoryId": "case",
+      "offers": [
+        {
+          "id": "coolermaster-q300l-demotech",
+          "shopId": "demotech",
+          "priceCents": 5333,
+          "inStock": true,
+          "url": "https://example.com/demotech/coolermaster-q300l"
+        },
+        {
+          "id": "coolermaster-q300l-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 5833,
+          "inStock": true,
+          "url": "https://example.com/bytehub/coolermaster-q300l"
+        },
+        {
+          "id": "coolermaster-q300l-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 6333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/coolermaster-q300l"
+        }
+      ]
+    },
+    {
+      "id": "fractal-ridge",
+      "slug": "fractal-ridge",
+      "name": "Fractal Design Ridge",
+      "brand": "Fractal",
+      "imageUrl": "/products/fractal-ridge.svg",
+      "spec": "{\"formFactor\":\"Mini-ITX\",\"supportedFormFactors\":[\"Mini-ITX\"],\"maxGpuLengthMm\":325,\"maxRadiatorMm\":240}",
+      "categoryId": "case",
+      "offers": [
+        {
+          "id": "fractal-ridge-demotech",
+          "shopId": "demotech",
+          "priceCents": 17333,
+          "inStock": true,
+          "url": "https://example.com/demotech/fractal-ridge"
+        },
+        {
+          "id": "fractal-ridge-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 18333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/fractal-ridge"
+        },
+        {
+          "id": "fractal-ridge-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 19333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/fractal-ridge"
+        }
+      ]
+    },
+    {
+      "id": "lian-li-a3",
+      "slug": "lian-li-a3",
+      "name": "Lian Li A3-mATX",
+      "brand": "Lian Li",
+      "imageUrl": "/products/lian-li-a3.svg",
+      "spec": "{\"formFactor\":\"Micro-ATX\",\"supportedFormFactors\":[\"Micro-ATX\",\"Mini-ITX\"],\"maxGpuLengthMm\":415,\"maxRadiatorMm\":240}",
+      "categoryId": "case",
+      "offers": [
+        {
+          "id": "lian-li-a3-demotech",
+          "shopId": "demotech",
+          "priceCents": 13667,
+          "inStock": true,
+          "url": "https://example.com/demotech/lian-li-a3"
+        },
+        {
+          "id": "lian-li-a3-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 14333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/lian-li-a3"
+        },
+        {
+          "id": "lian-li-a3-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 15000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/lian-li-a3"
+        }
+      ]
+    },
+    {
+      "id": "antec-cx200m",
+      "slug": "antec-cx200m",
+      "name": "Antec CX200M RGB Elite",
+      "brand": "Antec",
+      "imageUrl": "/products/antec-cx200m.svg",
+      "spec": "{\"formFactor\":\"Micro-ATX\",\"supportedFormFactors\":[\"Micro-ATX\",\"Mini-ITX\"],\"maxGpuLengthMm\":330,\"maxRadiatorMm\":240}",
+      "categoryId": "case",
+      "offers": [
+        {
+          "id": "antec-cx200m-demotech",
+          "shopId": "demotech",
+          "priceCents": 4667,
+          "inStock": true,
+          "url": "https://example.com/demotech/antec-cx200m"
+        },
+        {
+          "id": "antec-cx200m-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 5167,
+          "inStock": true,
+          "url": "https://example.com/bytehub/antec-cx200m"
+        },
+        {
+          "id": "antec-cx200m-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 5667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/antec-cx200m"
+        }
+      ]
+    },
+    {
+      "id": "phanteks-xt-pro",
+      "slug": "phanteks-xt-pro",
+      "name": "Phanteks XT PRO Ultra",
+      "brand": "Phanteks",
+      "imageUrl": "/products/phanteks-xt-pro.svg",
+      "spec": "{\"formFactor\":\"ATX\",\"supportedFormFactors\":[\"ATX\",\"Micro-ATX\",\"Mini-ITX\"],\"maxGpuLengthMm\":435,\"maxRadiatorMm\":360}",
+      "categoryId": "case",
+      "offers": [
+        {
+          "id": "phanteks-xt-pro-demotech",
+          "shopId": "demotech",
+          "priceCents": 12333,
+          "inStock": true,
+          "url": "https://example.com/demotech/phanteks-xt-pro"
+        },
+        {
+          "id": "phanteks-xt-pro-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 13000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/phanteks-xt-pro"
+        },
+        {
+          "id": "phanteks-xt-pro-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 13667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/phanteks-xt-pro"
+        }
+      ]
+    },
+    {
+      "id": "nzxt-h6-flow",
+      "slug": "nzxt-h6-flow",
+      "name": "NZXT H6 Flow",
+      "brand": "NZXT",
+      "imageUrl": "/products/nzxt-h6-flow.svg",
+      "spec": "{\"formFactor\":\"ATX\",\"supportedFormFactors\":[\"ATX\",\"Micro-ATX\",\"Mini-ITX\"],\"maxGpuLengthMm\":365,\"maxRadiatorMm\":360}",
+      "categoryId": "case",
+      "offers": [
+        {
+          "id": "nzxt-h6-flow-demotech",
+          "shopId": "demotech",
+          "priceCents": 15000,
+          "inStock": true,
+          "url": "https://example.com/demotech/nzxt-h6-flow"
+        },
+        {
+          "id": "nzxt-h6-flow-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 15833,
+          "inStock": true,
+          "url": "https://example.com/bytehub/nzxt-h6-flow"
+        },
+        {
+          "id": "nzxt-h6-flow-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 16667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/nzxt-h6-flow"
+        }
+      ]
+    },
+    {
+      "id": "corsair-rm750e",
+      "slug": "corsair-rm750e",
+      "name": "Corsair RM750e 750W 80+ Gold",
+      "brand": "Corsair",
+      "imageUrl": "/products/corsair-rm750e.svg",
+      "spec": "{\"wattage\":750,\"efficiency\":\"80+ Gold\",\"pcie8pin\":3}",
+      "categoryId": "psu",
+      "offers": [
+        {
+          "id": "corsair-rm750e-demotech",
+          "shopId": "demotech",
+          "priceCents": 13000,
+          "inStock": true,
+          "url": "https://example.com/demotech/corsair-rm750e"
+        },
+        {
+          "id": "corsair-rm750e-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 13667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/corsair-rm750e"
+        },
+        {
+          "id": "corsair-rm750e-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 14333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/corsair-rm750e"
+        }
+      ]
+    },
+    {
+      "id": "corsair-rm850e",
+      "slug": "corsair-rm850e",
+      "name": "Corsair RM850e 850W 80+ Gold",
+      "brand": "Corsair",
+      "imageUrl": "/products/corsair-rm850e.svg",
+      "spec": "{\"wattage\":850,\"efficiency\":\"80+ Gold\",\"pcie8pin\":4}",
+      "categoryId": "psu",
+      "offers": [
+        {
+          "id": "corsair-rm850e-demotech",
+          "shopId": "demotech",
+          "priceCents": 15333,
+          "inStock": true,
+          "url": "https://example.com/demotech/corsair-rm850e"
+        },
+        {
+          "id": "corsair-rm850e-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 16000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/corsair-rm850e"
+        },
+        {
+          "id": "corsair-rm850e-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 17000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/corsair-rm850e"
+        }
+      ]
+    },
+    {
+      "id": "corsair-rm1000x",
+      "slug": "corsair-rm1000x",
+      "name": "Corsair RM1000x 1000W 80+ Gold",
+      "brand": "Corsair",
+      "imageUrl": "/products/corsair-rm1000x.svg",
+      "spec": "{\"wattage\":1000,\"efficiency\":\"80+ Gold\",\"pcie8pin\":6}",
+      "categoryId": "psu",
+      "offers": [
+        {
+          "id": "corsair-rm1000x-demotech",
+          "shopId": "demotech",
+          "priceCents": 20667,
+          "inStock": true,
+          "url": "https://example.com/demotech/corsair-rm1000x"
+        },
+        {
+          "id": "corsair-rm1000x-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 21667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/corsair-rm1000x"
+        },
+        {
+          "id": "corsair-rm1000x-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 22667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/corsair-rm1000x"
+        }
+      ]
+    },
+    {
+      "id": "seasonic-focus-750",
+      "slug": "seasonic-focus-750",
+      "name": "Seasonic Focus GX 750W 80+ Gold",
+      "brand": "Seasonic",
+      "imageUrl": "/products/seasonic-focus-750.svg",
+      "spec": "{\"wattage\":750,\"efficiency\":\"80+ Gold\",\"pcie8pin\":4}",
+      "categoryId": "psu",
+      "offers": [
+        {
+          "id": "seasonic-focus-750-demotech",
+          "shopId": "demotech",
+          "priceCents": 14000,
+          "inStock": true,
+          "url": "https://example.com/demotech/seasonic-focus-750"
+        },
+        {
+          "id": "seasonic-focus-750-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 14667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/seasonic-focus-750"
+        },
+        {
+          "id": "seasonic-focus-750-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 15333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/seasonic-focus-750"
+        }
+      ]
+    },
+    {
+      "id": "seasonic-focus-850",
+      "slug": "seasonic-focus-850",
+      "name": "Seasonic Focus GX 850W 80+ Gold",
+      "brand": "Seasonic",
+      "imageUrl": "/products/seasonic-focus-850.svg",
+      "spec": "{\"wattage\":850,\"efficiency\":\"80+ Gold\",\"pcie8pin\":4}",
+      "categoryId": "psu",
+      "offers": [
+        {
+          "id": "seasonic-focus-850-demotech",
+          "shopId": "demotech",
+          "priceCents": 16333,
+          "inStock": true,
+          "url": "https://example.com/demotech/seasonic-focus-850"
+        },
+        {
+          "id": "seasonic-focus-850-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 17333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/seasonic-focus-850"
+        },
+        {
+          "id": "seasonic-focus-850-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 18333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/seasonic-focus-850"
+        }
+      ]
+    },
+    {
+      "id": "msi-mag-a750gl",
+      "slug": "msi-mag-a750gl",
+      "name": "MSI MAG A750GL PCIE5 750W",
+      "brand": "MSI",
+      "imageUrl": "/products/msi-mag-a750gl.svg",
+      "spec": "{\"wattage\":750,\"efficiency\":\"80+ Gold\",\"pcie8pin\":3}",
+      "categoryId": "psu",
+      "offers": [
+        {
+          "id": "msi-mag-a750gl-demotech",
+          "shopId": "demotech",
+          "priceCents": 12000,
+          "inStock": true,
+          "url": "https://example.com/demotech/msi-mag-a750gl"
+        },
+        {
+          "id": "msi-mag-a750gl-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 12667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/msi-mag-a750gl"
+        },
+        {
+          "id": "msi-mag-a750gl-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 13333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/msi-mag-a750gl"
+        }
+      ]
+    },
+    {
+      "id": "msi-mag-a850gl",
+      "slug": "msi-mag-a850gl",
+      "name": "MSI MAG A850GL PCIE5 850W",
+      "brand": "MSI",
+      "imageUrl": "/products/msi-mag-a850gl.svg",
+      "spec": "{\"wattage\":850,\"efficiency\":\"80+ Gold\",\"pcie8pin\":4}",
+      "categoryId": "psu",
+      "offers": [
+        {
+          "id": "msi-mag-a850gl-demotech",
+          "shopId": "demotech",
+          "priceCents": 14333,
+          "inStock": true,
+          "url": "https://example.com/demotech/msi-mag-a850gl"
+        },
+        {
+          "id": "msi-mag-a850gl-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 15000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/msi-mag-a850gl"
+        },
+        {
+          "id": "msi-mag-a850gl-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 16000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/msi-mag-a850gl"
+        }
+      ]
+    },
+    {
+      "id": "coolermaster-mwe-650",
+      "slug": "coolermaster-mwe-650",
+      "name": "Cooler Master MWE Gold 650 V2",
+      "brand": "Cooler Master",
+      "imageUrl": "/products/coolermaster-mwe-650.svg",
+      "spec": "{\"wattage\":650,\"efficiency\":\"80+ Gold\",\"pcie8pin\":2}",
+      "categoryId": "psu",
+      "offers": [
+        {
+          "id": "coolermaster-mwe-650-demotech",
+          "shopId": "demotech",
+          "priceCents": 9333,
+          "inStock": true,
+          "url": "https://example.com/demotech/coolermaster-mwe-650"
+        },
+        {
+          "id": "coolermaster-mwe-650-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 10000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/coolermaster-mwe-650"
+        },
+        {
+          "id": "coolermaster-mwe-650-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 10667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/coolermaster-mwe-650"
+        }
+      ]
+    },
+    {
+      "id": "coolermaster-mwe-550",
+      "slug": "coolermaster-mwe-550",
+      "name": "Cooler Master MWE Bronze 550 V2",
+      "brand": "Cooler Master",
+      "imageUrl": "/products/coolermaster-mwe-550.svg",
+      "spec": "{\"wattage\":550,\"efficiency\":\"80+ Bronze\",\"pcie8pin\":2}",
+      "categoryId": "psu",
+      "offers": [
+        {
+          "id": "coolermaster-mwe-550-demotech",
+          "shopId": "demotech",
+          "priceCents": 6333,
+          "inStock": true,
+          "url": "https://example.com/demotech/coolermaster-mwe-550"
+        },
+        {
+          "id": "coolermaster-mwe-550-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 7000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/coolermaster-mwe-550"
+        },
+        {
+          "id": "coolermaster-mwe-550-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 7667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/coolermaster-mwe-550"
+        }
+      ]
+    },
+    {
+      "id": "antec-g750",
+      "slug": "antec-g750",
+      "name": "Antec NeoECO Gold 750W",
+      "brand": "Antec",
+      "imageUrl": "/products/antec-g750.svg",
+      "spec": "{\"wattage\":750,\"efficiency\":\"80+ Gold\",\"pcie8pin\":4}",
+      "categoryId": "psu",
+      "offers": [
+        {
+          "id": "antec-g750-demotech",
+          "shopId": "demotech",
+          "priceCents": 10333,
+          "inStock": true,
+          "url": "https://example.com/demotech/antec-g750"
+        },
+        {
+          "id": "antec-g750-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 11000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/antec-g750"
+        },
+        {
+          "id": "antec-g750-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 11667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/antec-g750"
+        }
+      ]
+    },
+    {
+      "id": "thermaltake-toughpower-850",
+      "slug": "thermaltake-toughpower-850",
+      "name": "Thermaltake Toughpower GF A3 850W",
+      "brand": "Thermaltake",
+      "imageUrl": "/products/thermaltake-toughpower-850.svg",
+      "spec": "{\"wattage\":850,\"efficiency\":\"80+ Gold\",\"pcie8pin\":4}",
+      "categoryId": "psu",
+      "offers": [
+        {
+          "id": "thermaltake-toughpower-850-demotech",
+          "shopId": "demotech",
+          "priceCents": 13333,
+          "inStock": true,
+          "url": "https://example.com/demotech/thermaltake-toughpower-850"
+        },
+        {
+          "id": "thermaltake-toughpower-850-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 14000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/thermaltake-toughpower-850"
+        },
+        {
+          "id": "thermaltake-toughpower-850-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 15000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/thermaltake-toughpower-850"
+        }
+      ]
+    },
+    {
+      "id": "bequiet-pure-power-12-750",
+      "slug": "bequiet-pure-power-12-750",
+      "name": "be quiet! Pure Power 12 M 750W",
+      "brand": "be quiet!",
+      "imageUrl": "/products/bequiet-pure-power-12-750.svg",
+      "spec": "{\"wattage\":750,\"efficiency\":\"80+ Gold\",\"pcie8pin\":4}",
+      "categoryId": "psu",
+      "offers": [
+        {
+          "id": "bequiet-pure-power-12-750-demotech",
+          "shopId": "demotech",
+          "priceCents": 13667,
+          "inStock": true,
+          "url": "https://example.com/demotech/bequiet-pure-power-12-750"
+        },
+        {
+          "id": "bequiet-pure-power-12-750-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 14333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/bequiet-pure-power-12-750"
+        },
+        {
+          "id": "bequiet-pure-power-12-750-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 15333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/bequiet-pure-power-12-750"
+        }
+      ]
+    },
+    {
+      "id": "windows-11-home",
+      "slug": "windows-11-home",
+      "name": "Microsoft Windows 11 Home",
+      "brand": "Microsoft",
+      "imageUrl": "/products/windows-11-home.svg",
+      "spec": "{\"type\":\"OS\",\"edition\":\"Home (64-bit)\"}",
+      "categoryId": "os",
+      "offers": [
+        {
+          "id": "windows-11-home-demotech",
+          "shopId": "demotech",
+          "priceCents": 12000,
+          "inStock": true,
+          "url": "https://example.com/demotech/windows-11-home"
+        },
+        {
+          "id": "windows-11-home-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 12500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/windows-11-home"
+        },
+        {
+          "id": "windows-11-home-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 13000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/windows-11-home"
+        }
+      ]
+    },
+    {
+      "id": "windows-11-pro",
+      "slug": "windows-11-pro",
+      "name": "Microsoft Windows 11 Pro",
+      "brand": "Microsoft",
+      "imageUrl": "/products/windows-11-pro.svg",
+      "spec": "{\"type\":\"OS\",\"edition\":\"Pro (64-bit)\"}",
+      "categoryId": "os",
+      "offers": [
+        {
+          "id": "windows-11-pro-demotech",
+          "shopId": "demotech",
+          "priceCents": 19667,
+          "inStock": true,
+          "url": "https://example.com/demotech/windows-11-pro"
+        },
+        {
+          "id": "windows-11-pro-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 20333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/windows-11-pro"
+        },
+        {
+          "id": "windows-11-pro-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 21000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/windows-11-pro"
+        }
+      ]
+    },
+    {
+      "id": "windows-10-pro",
+      "slug": "windows-10-pro",
+      "name": "Microsoft Windows 10 Pro",
+      "brand": "Microsoft",
+      "imageUrl": "/products/windows-10-pro.svg",
+      "spec": "{\"type\":\"OS\",\"edition\":\"Pro (64-bit)\"}",
+      "categoryId": "os",
+      "offers": [
+        {
+          "id": "windows-10-pro-demotech",
+          "shopId": "demotech",
+          "priceCents": 14667,
+          "inStock": true,
+          "url": "https://example.com/demotech/windows-10-pro"
+        },
+        {
+          "id": "windows-10-pro-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 15333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/windows-10-pro"
+        },
+        {
+          "id": "windows-10-pro-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 16000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/windows-10-pro"
+        }
+      ]
+    },
+    {
+      "id": "ubuntu-desktop-2404",
+      "slug": "ubuntu-desktop-2404",
+      "name": "Ubuntu 24.04 LTS Desktop",
+      "brand": "Canonical",
+      "imageUrl": "/products/ubuntu-desktop-2404.svg",
+      "spec": "{\"type\":\"OS\",\"edition\":\"Free / Open source\"}",
+      "categoryId": "os",
+      "offers": [
+        {
+          "id": "ubuntu-desktop-2404-demotech",
+          "shopId": "demotech",
+          "priceCents": 0,
+          "inStock": true,
+          "url": "https://example.com/demotech/ubuntu-desktop-2404"
+        },
+        {
+          "id": "ubuntu-desktop-2404-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 0,
+          "inStock": true,
+          "url": "https://example.com/bytehub/ubuntu-desktop-2404"
+        },
+        {
+          "id": "ubuntu-desktop-2404-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 0,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/ubuntu-desktop-2404"
+        }
+      ]
+    },
+    {
+      "id": "fedora-workstation-41",
+      "slug": "fedora-workstation-41",
+      "name": "Fedora Workstation 41",
+      "brand": "Fedora Project",
+      "imageUrl": "/products/fedora-workstation-41.svg",
+      "spec": "{\"type\":\"OS\",\"edition\":\"Free / Open source\"}",
+      "categoryId": "os",
+      "offers": [
+        {
+          "id": "fedora-workstation-41-demotech",
+          "shopId": "demotech",
+          "priceCents": 0,
+          "inStock": true,
+          "url": "https://example.com/demotech/fedora-workstation-41"
+        },
+        {
+          "id": "fedora-workstation-41-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 0,
+          "inStock": true,
+          "url": "https://example.com/bytehub/fedora-workstation-41"
+        },
+        {
+          "id": "fedora-workstation-41-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 0,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/fedora-workstation-41"
+        }
+      ]
+    },
+    {
+      "id": "aoc-24g2",
+      "slug": "aoc-24g2",
+      "name": "AOC 24G2 24\" 144Hz",
+      "brand": "AOC",
+      "imageUrl": "/products/aoc-24g2.svg",
+      "spec": "{\"type\":\"Monitor\",\"size\":\"24\\\"\",\"resolution\":\"1080p\",\"refreshHz\":144,\"panel\":\"IPS\"}",
+      "categoryId": "monitor",
+      "offers": [
+        {
+          "id": "aoc-24g2-demotech",
+          "shopId": "demotech",
+          "priceCents": 15000,
+          "inStock": true,
+          "url": "https://example.com/demotech/aoc-24g2"
+        },
+        {
+          "id": "aoc-24g2-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 15667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/aoc-24g2"
+        },
+        {
+          "id": "aoc-24g2-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 16333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/aoc-24g2"
+        }
+      ]
+    },
+    {
+      "id": "dell-s2725ds",
+      "slug": "dell-s2725ds",
+      "name": "Dell S2725DS 27\" 100Hz",
+      "brand": "Dell",
+      "imageUrl": "/products/dell-s2725ds.svg",
+      "spec": "{\"type\":\"Monitor\",\"size\":\"27\\\"\",\"resolution\":\"1440p\",\"refreshHz\":100,\"panel\":\"IPS\"}",
+      "categoryId": "monitor",
+      "offers": [
+        {
+          "id": "dell-s2725ds-demotech",
+          "shopId": "demotech",
+          "priceCents": 22000,
+          "inStock": true,
+          "url": "https://example.com/demotech/dell-s2725ds"
+        },
+        {
+          "id": "dell-s2725ds-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 23000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/dell-s2725ds"
+        },
+        {
+          "id": "dell-s2725ds-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 24000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/dell-s2725ds"
+        }
+      ]
+    },
+    {
+      "id": "gigabyte-m27q",
+      "slug": "gigabyte-m27q",
+      "name": "Gigabyte M27Q 27\" 170Hz",
+      "brand": "Gigabyte",
+      "imageUrl": "/products/gigabyte-m27q.svg",
+      "spec": "{\"type\":\"Monitor\",\"size\":\"27\\\"\",\"resolution\":\"1440p\",\"refreshHz\":170,\"panel\":\"IPS\"}",
+      "categoryId": "monitor",
+      "offers": [
+        {
+          "id": "gigabyte-m27q-demotech",
+          "shopId": "demotech",
+          "priceCents": 30000,
+          "inStock": true,
+          "url": "https://example.com/demotech/gigabyte-m27q"
+        },
+        {
+          "id": "gigabyte-m27q-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 31000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/gigabyte-m27q"
+        },
+        {
+          "id": "gigabyte-m27q-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 32000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/gigabyte-m27q"
+        }
+      ]
+    },
+    {
+      "id": "lg-27gp850",
+      "slug": "lg-27gp850",
+      "name": "LG UltraGear 27GP850-B",
+      "brand": "LG",
+      "imageUrl": "/products/lg-27gp850.svg",
+      "spec": "{\"type\":\"Monitor\",\"size\":\"27\\\"\",\"resolution\":\"1440p\",\"refreshHz\":165,\"panel\":\"Nano IPS\"}",
+      "categoryId": "monitor",
+      "offers": [
+        {
+          "id": "lg-27gp850-demotech",
+          "shopId": "demotech",
+          "priceCents": 35000,
+          "inStock": true,
+          "url": "https://example.com/demotech/lg-27gp850"
+        },
+        {
+          "id": "lg-27gp850-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 36333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/lg-27gp850"
+        },
+        {
+          "id": "lg-27gp850-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 37667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/lg-27gp850"
+        }
+      ]
+    },
+    {
+      "id": "asus-tuf-vg259qm",
+      "slug": "asus-tuf-vg259qm",
+      "name": "ASUS TUF Gaming VG259QM",
+      "brand": "ASUS",
+      "imageUrl": "/products/asus-tuf-vg259qm.svg",
+      "spec": "{\"type\":\"Monitor\",\"size\":\"24.5\\\"\",\"resolution\":\"1080p\",\"refreshHz\":280,\"panel\":\"IPS\"}",
+      "categoryId": "monitor",
+      "offers": [
+        {
+          "id": "asus-tuf-vg259qm-demotech",
+          "shopId": "demotech",
+          "priceCents": 30000,
+          "inStock": true,
+          "url": "https://example.com/demotech/asus-tuf-vg259qm"
+        },
+        {
+          "id": "asus-tuf-vg259qm-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 31333,
+          "inStock": true,
+          "url": "https://example.com/bytehub/asus-tuf-vg259qm"
+        },
+        {
+          "id": "asus-tuf-vg259qm-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 32667,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/asus-tuf-vg259qm"
+        }
+      ]
+    },
+    {
+      "id": "samsung-odyssey-g7-27",
+      "slug": "samsung-odyssey-g7-27",
+      "name": "Samsung Odyssey G7 27\"",
+      "brand": "Samsung",
+      "imageUrl": "/products/samsung-odyssey-g7-27.svg",
+      "spec": "{\"type\":\"Monitor\",\"size\":\"27\\\"\",\"resolution\":\"1440p\",\"refreshHz\":240,\"panel\":\"VA\"}",
+      "categoryId": "monitor",
+      "offers": [
+        {
+          "id": "samsung-odyssey-g7-27-demotech",
+          "shopId": "demotech",
+          "priceCents": 50000,
+          "inStock": true,
+          "url": "https://example.com/demotech/samsung-odyssey-g7-27"
+        },
+        {
+          "id": "samsung-odyssey-g7-27-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 52000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/samsung-odyssey-g7-27"
+        },
+        {
+          "id": "samsung-odyssey-g7-27-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 54000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/samsung-odyssey-g7-27"
+        }
+      ]
+    },
+    {
+      "id": "dell-u2723qe",
+      "slug": "dell-u2723qe",
+      "name": "Dell UltraSharp U2723QE 4K",
+      "brand": "Dell",
+      "imageUrl": "/products/dell-u2723qe.svg",
+      "spec": "{\"type\":\"Monitor\",\"size\":\"27\\\"\",\"resolution\":\"4K\",\"refreshHz\":60,\"panel\":\"IPS Black\"}",
+      "categoryId": "monitor",
+      "offers": [
+        {
+          "id": "dell-u2723qe-demotech",
+          "shopId": "demotech",
+          "priceCents": 50000,
+          "inStock": true,
+          "url": "https://example.com/demotech/dell-u2723qe"
+        },
+        {
+          "id": "dell-u2723qe-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 52000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/dell-u2723qe"
+        },
+        {
+          "id": "dell-u2723qe-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 54000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/dell-u2723qe"
+        }
+      ]
+    },
+    {
+      "id": "samsung-odyssey-g9-49",
+      "slug": "samsung-odyssey-g9-49",
+      "name": "Samsung Odyssey G9 49\" DQHD",
+      "brand": "Samsung",
+      "imageUrl": "/products/samsung-odyssey-g9-49.svg",
+      "spec": "{\"type\":\"Monitor\",\"size\":\"49\\\"\",\"resolution\":\"DQHD\",\"refreshHz\":240,\"panel\":\"VA\"}",
+      "categoryId": "monitor",
+      "offers": [
+        {
+          "id": "samsung-odyssey-g9-49-demotech",
+          "shopId": "demotech",
+          "priceCents": 100000,
+          "inStock": true,
+          "url": "https://example.com/demotech/samsung-odyssey-g9-49"
+        },
+        {
+          "id": "samsung-odyssey-g9-49-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 104000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/samsung-odyssey-g9-49"
+        },
+        {
+          "id": "samsung-odyssey-g9-49-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 108000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/samsung-odyssey-g9-49"
+        }
+      ]
+    },
+    {
+      "id": "arctic-p12-pwm",
+      "slug": "arctic-p12-pwm",
+      "name": "Arctic P12 PWM 120mm",
+      "brand": "Arctic",
+      "imageUrl": "/products/arctic-p12-pwm.svg",
+      "spec": "{\"type\":\"Case Fan\",\"size\":\"120mm\",\"connection\":\"4-pin PWM\"}",
+      "categoryId": "fans",
+      "offers": [
+        {
+          "id": "arctic-p12-pwm-demotech",
+          "shopId": "demotech",
+          "priceCents": 1000,
+          "inStock": true,
+          "url": "https://example.com/demotech/arctic-p12-pwm"
+        },
+        {
+          "id": "arctic-p12-pwm-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 1100,
+          "inStock": true,
+          "url": "https://example.com/bytehub/arctic-p12-pwm"
+        },
+        {
+          "id": "arctic-p12-pwm-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 1200,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/arctic-p12-pwm"
+        }
+      ]
+    },
+    {
+      "id": "arctic-p14-pwm",
+      "slug": "arctic-p14-pwm",
+      "name": "Arctic P14 PWM 140mm",
+      "brand": "Arctic",
+      "imageUrl": "/products/arctic-p14-pwm.svg",
+      "spec": "{\"type\":\"Case Fan\",\"size\":\"140mm\",\"connection\":\"4-pin PWM\"}",
+      "categoryId": "fans",
+      "offers": [
+        {
+          "id": "arctic-p14-pwm-demotech",
+          "shopId": "demotech",
+          "priceCents": 1200,
+          "inStock": true,
+          "url": "https://example.com/demotech/arctic-p14-pwm"
+        },
+        {
+          "id": "arctic-p14-pwm-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 1300,
+          "inStock": true,
+          "url": "https://example.com/bytehub/arctic-p14-pwm"
+        },
+        {
+          "id": "arctic-p14-pwm-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 1400,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/arctic-p14-pwm"
+        }
+      ]
+    },
+    {
+      "id": "noctua-nf-a12x25",
+      "slug": "noctua-nf-a12x25",
+      "name": "Noctua NF-A12x25 PWM",
+      "brand": "Noctua",
+      "imageUrl": "/products/noctua-nf-a12x25.svg",
+      "spec": "{\"type\":\"Case Fan\",\"size\":\"120mm\",\"connection\":\"4-pin PWM\"}",
+      "categoryId": "fans",
+      "offers": [
+        {
+          "id": "noctua-nf-a12x25-demotech",
+          "shopId": "demotech",
+          "priceCents": 3500,
+          "inStock": true,
+          "url": "https://example.com/demotech/noctua-nf-a12x25"
+        },
+        {
+          "id": "noctua-nf-a12x25-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 3700,
+          "inStock": true,
+          "url": "https://example.com/bytehub/noctua-nf-a12x25"
+        },
+        {
+          "id": "noctua-nf-a12x25-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 3900,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/noctua-nf-a12x25"
+        }
+      ]
+    },
+    {
+      "id": "bequiet-silent-wings-4",
+      "slug": "bequiet-silent-wings-4",
+      "name": "be quiet! Silent Wings 4 120mm",
+      "brand": "be quiet!",
+      "imageUrl": "/products/bequiet-silent-wings-4.svg",
+      "spec": "{\"type\":\"Case Fan\",\"size\":\"120mm\",\"connection\":\"4-pin PWM\"}",
+      "categoryId": "fans",
+      "offers": [
+        {
+          "id": "bequiet-silent-wings-4-demotech",
+          "shopId": "demotech",
+          "priceCents": 2500,
+          "inStock": true,
+          "url": "https://example.com/demotech/bequiet-silent-wings-4"
+        },
+        {
+          "id": "bequiet-silent-wings-4-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 2700,
+          "inStock": true,
+          "url": "https://example.com/bytehub/bequiet-silent-wings-4"
+        },
+        {
+          "id": "bequiet-silent-wings-4-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 2900,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/bequiet-silent-wings-4"
+        }
+      ]
+    },
+    {
+      "id": "corsair-ll120-3pack",
+      "slug": "corsair-ll120-3pack",
+      "name": "Corsair LL120 RGB (3-pack)",
+      "brand": "Corsair",
+      "imageUrl": "/products/corsair-ll120-3pack.svg",
+      "spec": "{\"type\":\"Case Fan\",\"size\":\"120mm\",\"connection\":\"RGB + PWM\"}",
+      "categoryId": "fans",
+      "offers": [
+        {
+          "id": "corsair-ll120-3pack-demotech",
+          "shopId": "demotech",
+          "priceCents": 9000,
+          "inStock": true,
+          "url": "https://example.com/demotech/corsair-ll120-3pack"
+        },
+        {
+          "id": "corsair-ll120-3pack-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 9500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/corsair-ll120-3pack"
+        },
+        {
+          "id": "corsair-ll120-3pack-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 10000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/corsair-ll120-3pack"
+        }
+      ]
+    },
+    {
+      "id": "lianli-uni-sl120-3pack",
+      "slug": "lianli-uni-sl120-3pack",
+      "name": "Lian Li Uni Fan SL120 (3-pack)",
+      "brand": "Lian Li",
+      "imageUrl": "/products/lianli-uni-sl120-3pack.svg",
+      "spec": "{\"type\":\"Case Fan\",\"size\":\"120mm\",\"connection\":\"RGB + PWM\"}",
+      "categoryId": "fans",
+      "offers": [
+        {
+          "id": "lianli-uni-sl120-3pack-demotech",
+          "shopId": "demotech",
+          "priceCents": 7000,
+          "inStock": true,
+          "url": "https://example.com/demotech/lianli-uni-sl120-3pack"
+        },
+        {
+          "id": "lianli-uni-sl120-3pack-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 7500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/lianli-uni-sl120-3pack"
+        },
+        {
+          "id": "lianli-uni-sl120-3pack-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 8000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/lianli-uni-sl120-3pack"
+        }
+      ]
+    },
+    {
+      "id": "redragon-k552",
+      "slug": "redragon-k552",
+      "name": "Redragon K552 Kumara TKL",
+      "brand": "Redragon",
+      "imageUrl": "/products/redragon-k552.svg",
+      "spec": "{\"type\":\"Keyboard\",\"switchType\":\"Outemu Blue\",\"layout\":\"TKL\",\"connection\":\"Wired\"}",
+      "categoryId": "keyboard",
+      "offers": [
+        {
+          "id": "redragon-k552-demotech",
+          "shopId": "demotech",
+          "priceCents": 3000,
+          "inStock": true,
+          "url": "https://example.com/demotech/redragon-k552"
+        },
+        {
+          "id": "redragon-k552-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 3300,
+          "inStock": true,
+          "url": "https://example.com/bytehub/redragon-k552"
+        },
+        {
+          "id": "redragon-k552-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 3600,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/redragon-k552"
+        }
+      ]
+    },
+    {
+      "id": "keychron-k2",
+      "slug": "keychron-k2",
+      "name": "Keychron K2 (V2)",
+      "brand": "Keychron",
+      "imageUrl": "/products/keychron-k2.svg",
+      "spec": "{\"type\":\"Keyboard\",\"switchType\":\"Gateron Brown\",\"layout\":\"75%\",\"connection\":\"Wireless / Wired\"}",
+      "categoryId": "keyboard",
+      "offers": [
+        {
+          "id": "keychron-k2-demotech",
+          "shopId": "demotech",
+          "priceCents": 8000,
+          "inStock": true,
+          "url": "https://example.com/demotech/keychron-k2"
+        },
+        {
+          "id": "keychron-k2-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 8500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/keychron-k2"
+        },
+        {
+          "id": "keychron-k2-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 9000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/keychron-k2"
+        }
+      ]
+    },
+    {
+      "id": "razer-huntsman-v3-pro",
+      "slug": "razer-huntsman-v3-pro",
+      "name": "Razer Huntsman V3 Pro",
+      "brand": "Razer",
+      "imageUrl": "/products/razer-huntsman-v3-pro.svg",
+      "spec": "{\"type\":\"Keyboard\",\"switchType\":\"Analog Optical\",\"layout\":\"Full\",\"connection\":\"Wired\"}",
+      "categoryId": "keyboard",
+      "offers": [
+        {
+          "id": "razer-huntsman-v3-pro-demotech",
+          "shopId": "demotech",
+          "priceCents": 15000,
+          "inStock": true,
+          "url": "https://example.com/demotech/razer-huntsman-v3-pro"
+        },
+        {
+          "id": "razer-huntsman-v3-pro-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 15667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/razer-huntsman-v3-pro"
+        },
+        {
+          "id": "razer-huntsman-v3-pro-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 16333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/razer-huntsman-v3-pro"
+        }
+      ]
+    },
+    {
+      "id": "corsair-k70-rgb-pro",
+      "slug": "corsair-k70-rgb-pro",
+      "name": "Corsair K70 RGB Pro",
+      "brand": "Corsair",
+      "imageUrl": "/products/corsair-k70-rgb-pro.svg",
+      "spec": "{\"type\":\"Keyboard\",\"switchType\":\"Cherry MX Red\",\"layout\":\"Full\",\"connection\":\"Wired\"}",
+      "categoryId": "keyboard",
+      "offers": [
+        {
+          "id": "corsair-k70-rgb-pro-demotech",
+          "shopId": "demotech",
+          "priceCents": 16000,
+          "inStock": true,
+          "url": "https://example.com/demotech/corsair-k70-rgb-pro"
+        },
+        {
+          "id": "corsair-k70-rgb-pro-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 16667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/corsair-k70-rgb-pro"
+        },
+        {
+          "id": "corsair-k70-rgb-pro-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 17333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/corsair-k70-rgb-pro"
+        }
+      ]
+    },
+    {
+      "id": "steelseries-apex-pro-tkl",
+      "slug": "steelseries-apex-pro-tkl",
+      "name": "SteelSeries Apex Pro TKL",
+      "brand": "SteelSeries",
+      "imageUrl": "/products/steelseries-apex-pro-tkl.svg",
+      "spec": "{\"type\":\"Keyboard\",\"switchType\":\"OmniPoint 2.0\",\"layout\":\"TKL\",\"connection\":\"Wired\"}",
+      "categoryId": "keyboard",
+      "offers": [
+        {
+          "id": "steelseries-apex-pro-tkl-demotech",
+          "shopId": "demotech",
+          "priceCents": 18000,
+          "inStock": true,
+          "url": "https://example.com/demotech/steelseries-apex-pro-tkl"
+        },
+        {
+          "id": "steelseries-apex-pro-tkl-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 18667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/steelseries-apex-pro-tkl"
+        },
+        {
+          "id": "steelseries-apex-pro-tkl-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 19333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/steelseries-apex-pro-tkl"
+        }
+      ]
+    },
+    {
+      "id": "logitech-g915-tkl",
+      "slug": "logitech-g915-tkl",
+      "name": "Logitech G915 TKL",
+      "brand": "Logitech",
+      "imageUrl": "/products/logitech-g915-tkl.svg",
+      "spec": "{\"type\":\"Keyboard\",\"switchType\":\"GL Tactile\",\"layout\":\"TKL\",\"connection\":\"Wireless\"}",
+      "categoryId": "keyboard",
+      "offers": [
+        {
+          "id": "logitech-g915-tkl-demotech",
+          "shopId": "demotech",
+          "priceCents": 20000,
+          "inStock": true,
+          "url": "https://example.com/demotech/logitech-g915-tkl"
+        },
+        {
+          "id": "logitech-g915-tkl-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 21000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/logitech-g915-tkl"
+        },
+        {
+          "id": "logitech-g915-tkl-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 22000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/logitech-g915-tkl"
+        }
+      ]
+    },
+    {
+      "id": "steelseries-rival-3",
+      "slug": "steelseries-rival-3",
+      "name": "SteelSeries Rival 3",
+      "brand": "SteelSeries",
+      "imageUrl": "/products/steelseries-rival-3.svg",
+      "spec": "{\"type\":\"Mouse\",\"dpi\":8500,\"connection\":\"Wired\"}",
+      "categoryId": "mouse",
+      "offers": [
+        {
+          "id": "steelseries-rival-3-demotech",
+          "shopId": "demotech",
+          "priceCents": 3000,
+          "inStock": true,
+          "url": "https://example.com/demotech/steelseries-rival-3"
+        },
+        {
+          "id": "steelseries-rival-3-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 3300,
+          "inStock": true,
+          "url": "https://example.com/bytehub/steelseries-rival-3"
+        },
+        {
+          "id": "steelseries-rival-3-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 3600,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/steelseries-rival-3"
+        }
+      ]
+    },
+    {
+      "id": "glorious-model-o",
+      "slug": "glorious-model-o",
+      "name": "Glorious Model O",
+      "brand": "Glorious",
+      "imageUrl": "/products/glorious-model-o.svg",
+      "spec": "{\"type\":\"Mouse\",\"dpi\":12000,\"connection\":\"Wired\"}",
+      "categoryId": "mouse",
+      "offers": [
+        {
+          "id": "glorious-model-o-demotech",
+          "shopId": "demotech",
+          "priceCents": 5000,
+          "inStock": true,
+          "url": "https://example.com/demotech/glorious-model-o"
+        },
+        {
+          "id": "glorious-model-o-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 5500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/glorious-model-o"
+        },
+        {
+          "id": "glorious-model-o-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 6000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/glorious-model-o"
+        }
+      ]
+    },
+    {
+      "id": "logitech-g502-x",
+      "slug": "logitech-g502-x",
+      "name": "Logitech G502 X",
+      "brand": "Logitech",
+      "imageUrl": "/products/logitech-g502-x.svg",
+      "spec": "{\"type\":\"Mouse\",\"dpi\":25600,\"connection\":\"Wired\"}",
+      "categoryId": "mouse",
+      "offers": [
+        {
+          "id": "logitech-g502-x-demotech",
+          "shopId": "demotech",
+          "priceCents": 6000,
+          "inStock": true,
+          "url": "https://example.com/demotech/logitech-g502-x"
+        },
+        {
+          "id": "logitech-g502-x-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 6500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/logitech-g502-x"
+        },
+        {
+          "id": "logitech-g502-x-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 7000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/logitech-g502-x"
+        }
+      ]
+    },
+    {
+      "id": "razer-deathadder-v3",
+      "slug": "razer-deathadder-v3",
+      "name": "Razer DeathAdder V3",
+      "brand": "Razer",
+      "imageUrl": "/products/razer-deathadder-v3.svg",
+      "spec": "{\"type\":\"Mouse\",\"dpi\":30000,\"connection\":\"Wired\"}",
+      "categoryId": "mouse",
+      "offers": [
+        {
+          "id": "razer-deathadder-v3-demotech",
+          "shopId": "demotech",
+          "priceCents": 7000,
+          "inStock": true,
+          "url": "https://example.com/demotech/razer-deathadder-v3"
+        },
+        {
+          "id": "razer-deathadder-v3-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 7500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/razer-deathadder-v3"
+        },
+        {
+          "id": "razer-deathadder-v3-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 8000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/razer-deathadder-v3"
+        }
+      ]
+    },
+    {
+      "id": "logitech-superlight-2",
+      "slug": "logitech-superlight-2",
+      "name": "Logitech G Pro X Superlight 2",
+      "brand": "Logitech",
+      "imageUrl": "/products/logitech-superlight-2.svg",
+      "spec": "{\"type\":\"Mouse\",\"dpi\":32000,\"connection\":\"Wireless\"}",
+      "categoryId": "mouse",
+      "offers": [
+        {
+          "id": "logitech-superlight-2-demotech",
+          "shopId": "demotech",
+          "priceCents": 16000,
+          "inStock": true,
+          "url": "https://example.com/demotech/logitech-superlight-2"
+        },
+        {
+          "id": "logitech-superlight-2-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 16667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/logitech-superlight-2"
+        },
+        {
+          "id": "logitech-superlight-2-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 17333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/logitech-superlight-2"
+        }
+      ]
+    },
+    {
+      "id": "razer-viper-v3-pro",
+      "slug": "razer-viper-v3-pro",
+      "name": "Razer Viper V3 Pro",
+      "brand": "Razer",
+      "imageUrl": "/products/razer-viper-v3-pro.svg",
+      "spec": "{\"type\":\"Mouse\",\"dpi\":35000,\"connection\":\"Wireless\"}",
+      "categoryId": "mouse",
+      "offers": [
+        {
+          "id": "razer-viper-v3-pro-demotech",
+          "shopId": "demotech",
+          "priceCents": 16000,
+          "inStock": true,
+          "url": "https://example.com/demotech/razer-viper-v3-pro"
+        },
+        {
+          "id": "razer-viper-v3-pro-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 16667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/razer-viper-v3-pro"
+        },
+        {
+          "id": "razer-viper-v3-pro-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 17333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/razer-viper-v3-pro"
+        }
+      ]
+    },
+    {
+      "id": "corsair-hs55-stereo",
+      "slug": "corsair-hs55-stereo",
+      "name": "Corsair HS55 Stereo",
+      "brand": "Corsair",
+      "imageUrl": "/products/corsair-hs55-stereo.svg",
+      "spec": "{\"type\":\"Headset\",\"connection\":\"Wired (3.5mm)\"}",
+      "categoryId": "headset",
+      "offers": [
+        {
+          "id": "corsair-hs55-stereo-demotech",
+          "shopId": "demotech",
+          "priceCents": 5000,
+          "inStock": true,
+          "url": "https://example.com/demotech/corsair-hs55-stereo"
+        },
+        {
+          "id": "corsair-hs55-stereo-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 5500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/corsair-hs55-stereo"
+        },
+        {
+          "id": "corsair-hs55-stereo-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 6000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/corsair-hs55-stereo"
+        }
+      ]
+    },
+    {
+      "id": "razer-blackshark-v2",
+      "slug": "razer-blackshark-v2",
+      "name": "Razer BlackShark V2",
+      "brand": "Razer",
+      "imageUrl": "/products/razer-blackshark-v2.svg",
+      "spec": "{\"type\":\"Headset\",\"connection\":\"Wired (USB)\"}",
+      "categoryId": "headset",
+      "offers": [
+        {
+          "id": "razer-blackshark-v2-demotech",
+          "shopId": "demotech",
+          "priceCents": 10000,
+          "inStock": true,
+          "url": "https://example.com/demotech/razer-blackshark-v2"
+        },
+        {
+          "id": "razer-blackshark-v2-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 10500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/razer-blackshark-v2"
+        },
+        {
+          "id": "razer-blackshark-v2-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 11000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/razer-blackshark-v2"
+        }
+      ]
+    },
+    {
+      "id": "hyperx-cloud-ii",
+      "slug": "hyperx-cloud-ii",
+      "name": "HyperX Cloud II",
+      "brand": "HyperX",
+      "imageUrl": "/products/hyperx-cloud-ii.svg",
+      "spec": "{\"type\":\"Headset\",\"connection\":\"Wired (USB)\"}",
+      "categoryId": "headset",
+      "offers": [
+        {
+          "id": "hyperx-cloud-ii-demotech",
+          "shopId": "demotech",
+          "priceCents": 8000,
+          "inStock": true,
+          "url": "https://example.com/demotech/hyperx-cloud-ii"
+        },
+        {
+          "id": "hyperx-cloud-ii-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 8500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/hyperx-cloud-ii"
+        },
+        {
+          "id": "hyperx-cloud-ii-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 9000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/hyperx-cloud-ii"
+        }
+      ]
+    },
+    {
+      "id": "steelseries-arctis-nova-7",
+      "slug": "steelseries-arctis-nova-7",
+      "name": "SteelSeries Arctis Nova 7",
+      "brand": "SteelSeries",
+      "imageUrl": "/products/steelseries-arctis-nova-7.svg",
+      "spec": "{\"type\":\"Headset\",\"connection\":\"Wireless\"}",
+      "categoryId": "headset",
+      "offers": [
+        {
+          "id": "steelseries-arctis-nova-7-demotech",
+          "shopId": "demotech",
+          "priceCents": 18000,
+          "inStock": true,
+          "url": "https://example.com/demotech/steelseries-arctis-nova-7"
+        },
+        {
+          "id": "steelseries-arctis-nova-7-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 18667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/steelseries-arctis-nova-7"
+        },
+        {
+          "id": "steelseries-arctis-nova-7-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 19333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/steelseries-arctis-nova-7"
+        }
+      ]
+    },
+    {
+      "id": "sennheiser-hd560s",
+      "slug": "sennheiser-hd560s",
+      "name": "Sennheiser HD 560S",
+      "brand": "Sennheiser",
+      "imageUrl": "/products/sennheiser-hd560s.svg",
+      "spec": "{\"type\":\"Headphones\",\"connection\":\"Wired (3.5mm)\"}",
+      "categoryId": "headset",
+      "offers": [
+        {
+          "id": "sennheiser-hd560s-demotech",
+          "shopId": "demotech",
+          "priceCents": 20000,
+          "inStock": true,
+          "url": "https://example.com/demotech/sennheiser-hd560s"
+        },
+        {
+          "id": "sennheiser-hd560s-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 21000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/sennheiser-hd560s"
+        },
+        {
+          "id": "sennheiser-hd560s-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 22000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/sennheiser-hd560s"
+        }
+      ]
+    },
+    {
+      "id": "logitech-g-pro-x-2",
+      "slug": "logitech-g-pro-x-2",
+      "name": "Logitech G Pro X 2 Lightspeed",
+      "brand": "Logitech",
+      "imageUrl": "/products/logitech-g-pro-x-2.svg",
+      "spec": "{\"type\":\"Headset\",\"connection\":\"Wireless\"}",
+      "categoryId": "headset",
+      "offers": [
+        {
+          "id": "logitech-g-pro-x-2-demotech",
+          "shopId": "demotech",
+          "priceCents": 25000,
+          "inStock": true,
+          "url": "https://example.com/demotech/logitech-g-pro-x-2"
+        },
+        {
+          "id": "logitech-g-pro-x-2-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 26000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/logitech-g-pro-x-2"
+        },
+        {
+          "id": "logitech-g-pro-x-2-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 27000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/logitech-g-pro-x-2"
+        }
+      ]
+    },
+    {
+      "id": "creative-pebble-v3",
+      "slug": "creative-pebble-v3",
+      "name": "Creative Pebble V3",
+      "brand": "Creative",
+      "imageUrl": "/products/creative-pebble-v3.svg",
+      "spec": "{\"type\":\"Speakers\",\"connection\":\"USB-C / Bluetooth\"}",
+      "categoryId": "speakers",
+      "offers": [
+        {
+          "id": "creative-pebble-v3-demotech",
+          "shopId": "demotech",
+          "priceCents": 4000,
+          "inStock": true,
+          "url": "https://example.com/demotech/creative-pebble-v3"
+        },
+        {
+          "id": "creative-pebble-v3-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 4400,
+          "inStock": true,
+          "url": "https://example.com/bytehub/creative-pebble-v3"
+        },
+        {
+          "id": "creative-pebble-v3-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 4800,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/creative-pebble-v3"
+        }
+      ]
+    },
+    {
+      "id": "logitech-z407",
+      "slug": "logitech-z407",
+      "name": "Logitech Z407 2.1",
+      "brand": "Logitech",
+      "imageUrl": "/products/logitech-z407.svg",
+      "spec": "{\"type\":\"Speakers\",\"connection\":\"Bluetooth\"}",
+      "categoryId": "speakers",
+      "offers": [
+        {
+          "id": "logitech-z407-demotech",
+          "shopId": "demotech",
+          "priceCents": 7000,
+          "inStock": true,
+          "url": "https://example.com/demotech/logitech-z407"
+        },
+        {
+          "id": "logitech-z407-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 7500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/logitech-z407"
+        },
+        {
+          "id": "logitech-z407-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 8000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/logitech-z407"
+        }
+      ]
+    },
+    {
+      "id": "edifier-r1280t",
+      "slug": "edifier-r1280t",
+      "name": "Edifier R1280T",
+      "brand": "Edifier",
+      "imageUrl": "/products/edifier-r1280t.svg",
+      "spec": "{\"type\":\"Speakers\",\"connection\":\"RCA / AUX\"}",
+      "categoryId": "speakers",
+      "offers": [
+        {
+          "id": "edifier-r1280t-demotech",
+          "shopId": "demotech",
+          "priceCents": 12000,
+          "inStock": true,
+          "url": "https://example.com/demotech/edifier-r1280t"
+        },
+        {
+          "id": "edifier-r1280t-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 12500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/edifier-r1280t"
+        },
+        {
+          "id": "edifier-r1280t-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 13000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/edifier-r1280t"
+        }
+      ]
+    },
+    {
+      "id": "razer-nommo-v2",
+      "slug": "razer-nommo-v2",
+      "name": "Razer Nommo V2",
+      "brand": "Razer",
+      "imageUrl": "/products/razer-nommo-v2.svg",
+      "spec": "{\"type\":\"Speakers\",\"connection\":\"USB / Bluetooth\"}",
+      "categoryId": "speakers",
+      "offers": [
+        {
+          "id": "razer-nommo-v2-demotech",
+          "shopId": "demotech",
+          "priceCents": 15000,
+          "inStock": true,
+          "url": "https://example.com/demotech/razer-nommo-v2"
+        },
+        {
+          "id": "razer-nommo-v2-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 15667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/razer-nommo-v2"
+        },
+        {
+          "id": "razer-nommo-v2-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 16333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/razer-nommo-v2"
+        }
+      ]
+    },
+    {
+      "id": "logitech-z623",
+      "slug": "logitech-z623",
+      "name": "Logitech Z623 2.1",
+      "brand": "Logitech",
+      "imageUrl": "/products/logitech-z623.svg",
+      "spec": "{\"type\":\"Speakers\",\"connection\":\"3.5mm / RCA\"}",
+      "categoryId": "speakers",
+      "offers": [
+        {
+          "id": "logitech-z623-demotech",
+          "shopId": "demotech",
+          "priceCents": 15000,
+          "inStock": true,
+          "url": "https://example.com/demotech/logitech-z623"
+        },
+        {
+          "id": "logitech-z623-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 15667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/logitech-z623"
+        },
+        {
+          "id": "logitech-z623-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 16333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/logitech-z623"
+        }
+      ]
+    },
+    {
+      "id": "anker-powerconf-c200",
+      "slug": "anker-powerconf-c200",
+      "name": "Anker PowerConf C200 2K",
+      "brand": "Anker",
+      "imageUrl": "/products/anker-powerconf-c200.svg",
+      "spec": "{\"type\":\"Webcam\",\"resolution\":\"2K\"}",
+      "categoryId": "webcam",
+      "offers": [
+        {
+          "id": "anker-powerconf-c200-demotech",
+          "shopId": "demotech",
+          "priceCents": 6000,
+          "inStock": true,
+          "url": "https://example.com/demotech/anker-powerconf-c200"
+        },
+        {
+          "id": "anker-powerconf-c200-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 6500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/anker-powerconf-c200"
+        },
+        {
+          "id": "anker-powerconf-c200-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 7000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/anker-powerconf-c200"
+        }
+      ]
+    },
+    {
+      "id": "logitech-c920",
+      "slug": "logitech-c920",
+      "name": "Logitech C920 HD Pro",
+      "brand": "Logitech",
+      "imageUrl": "/products/logitech-c920.svg",
+      "spec": "{\"type\":\"Webcam\",\"resolution\":\"1080p\"}",
+      "categoryId": "webcam",
+      "offers": [
+        {
+          "id": "logitech-c920-demotech",
+          "shopId": "demotech",
+          "priceCents": 7000,
+          "inStock": true,
+          "url": "https://example.com/demotech/logitech-c920"
+        },
+        {
+          "id": "logitech-c920-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 7500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/logitech-c920"
+        },
+        {
+          "id": "logitech-c920-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 8000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/logitech-c920"
+        }
+      ]
+    },
+    {
+      "id": "razer-kiyo-pro",
+      "slug": "razer-kiyo-pro",
+      "name": "Razer Kiyo Pro",
+      "brand": "Razer",
+      "imageUrl": "/products/razer-kiyo-pro.svg",
+      "spec": "{\"type\":\"Webcam\",\"resolution\":\"1080p60\"}",
+      "categoryId": "webcam",
+      "offers": [
+        {
+          "id": "razer-kiyo-pro-demotech",
+          "shopId": "demotech",
+          "priceCents": 13000,
+          "inStock": true,
+          "url": "https://example.com/demotech/razer-kiyo-pro"
+        },
+        {
+          "id": "razer-kiyo-pro-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 13500,
+          "inStock": true,
+          "url": "https://example.com/bytehub/razer-kiyo-pro"
+        },
+        {
+          "id": "razer-kiyo-pro-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 14000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/razer-kiyo-pro"
+        }
+      ]
+    },
+    {
+      "id": "elgato-facecam",
+      "slug": "elgato-facecam",
+      "name": "Elgato Facecam",
+      "brand": "Elgato",
+      "imageUrl": "/products/elgato-facecam.svg",
+      "spec": "{\"type\":\"Webcam\",\"resolution\":\"1080p60\"}",
+      "categoryId": "webcam",
+      "offers": [
+        {
+          "id": "elgato-facecam-demotech",
+          "shopId": "demotech",
+          "priceCents": 15000,
+          "inStock": true,
+          "url": "https://example.com/demotech/elgato-facecam"
+        },
+        {
+          "id": "elgato-facecam-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 15667,
+          "inStock": true,
+          "url": "https://example.com/bytehub/elgato-facecam"
+        },
+        {
+          "id": "elgato-facecam-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 16333,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/elgato-facecam"
+        }
+      ]
+    },
+    {
+      "id": "logitech-brio-4k",
+      "slug": "logitech-brio-4k",
+      "name": "Logitech Brio 4K",
+      "brand": "Logitech",
+      "imageUrl": "/products/logitech-brio-4k.svg",
+      "spec": "{\"type\":\"Webcam\",\"resolution\":\"4K\"}",
+      "categoryId": "webcam",
+      "offers": [
+        {
+          "id": "logitech-brio-4k-demotech",
+          "shopId": "demotech",
+          "priceCents": 20000,
+          "inStock": true,
+          "url": "https://example.com/demotech/logitech-brio-4k"
+        },
+        {
+          "id": "logitech-brio-4k-bytehub",
+          "shopId": "bytehub",
+          "priceCents": 21000,
+          "inStock": true,
+          "url": "https://example.com/bytehub/logitech-brio-4k"
+        },
+        {
+          "id": "logitech-brio-4k-pakrigs",
+          "shopId": "pakrigs",
+          "priceCents": 22000,
+          "inStock": true,
+          "url": "https://example.com/pakrigs/logitech-brio-4k"
+        }
+      ]
+    }
+  ]
+}

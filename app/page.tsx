@@ -1,8 +1,5 @@
-import { cookies } from "next/headers";
 import { BUILDER_CATEGORIES, PERIPHERAL_CATEGORIES } from "@/lib/types";
-import { prisma } from "@/lib/prisma";
-import { cheapestOffer } from "@/lib/queries";
-import { evaluateCompatibility, itemsFromListItems } from "@/lib/compat";
+import { cheapestOffer, getCurrentListWithProducts } from "@/lib/queries";
 import { formatMoney } from "@/lib/money";
 import { CompatBar } from "@/components/CompatBar";
 import { PartRow, type BuilderItem } from "@/components/PartRow";
@@ -12,19 +9,7 @@ import { startNewList, autoCompleteBuild } from "./actions";
 export const dynamic = "force-dynamic";
 
 export default async function BuilderPage() {
-  const listId = (await cookies()).get("pb_list")?.value;
-  const list = listId
-    ? await prisma.buildList.findUnique({
-        where: { id: listId },
-        include: {
-          items: {
-            include: { product: { include: { offers: { include: { shop: true } } } } },
-          },
-        },
-      })
-    : null;
-
-  const items = list?.items ?? [];
+  const { listId, shareToken, items, compat } = await getCurrentListWithProducts();
 
   const grouped: Record<string, BuilderItem[]> = {};
   for (const item of items) {
@@ -36,7 +21,6 @@ export default async function BuilderPage() {
     });
   }
 
-  const compat = evaluateCompatibility(itemsFromListItems(items));
   const total = items.reduce((sum, item) => {
     const offer = cheapestOffer(item.product.offers);
     return sum + (offer?.priceCents ?? 0) * item.qty;
@@ -61,16 +45,18 @@ export default async function BuilderPage() {
             <h1 className="text-3xl font-semibold tracking-tight">Choose your parts</h1>
             <p className="mt-1 text-muted">Build a list, check fit, and compare sample shop prices.</p>
             <div className="mt-3 flex items-center gap-3 text-sm text-muted">
-              <span className="chip">{filledCategories}/{coreCount} core parts</span>
-              <span className="chip">{partCount} part{partCount === 1 ? "" : "s"}</span>
-              {listId ? (
-                <span className="chip font-mono">/list/{listId.slice(0, 8)}</span>
-              ) : null}
+              <span className="chip">
+                {filledCategories}/{coreCount} core parts
+              </span>
+              <span className="chip">
+                {partCount} part{partCount === 1 ? "" : "s"}
+              </span>
+              {listId ? <span className="chip font-mono">list/{listId.slice(0, 8)}</span> : null}
             </div>
           </div>
           <div className="flex gap-2">
-            {listId ? (
-              <a href={`/list/${listId}`} className="btn btn-ghost">
+            {shareToken ? (
+              <a href={`/list/${shareToken}`} className="btn btn-ghost">
                 Copy permalink
               </a>
             ) : null}
@@ -149,7 +135,7 @@ export default async function BuilderPage() {
         <span>{formatMoney(total)}</span>
       </div>
 
-      {compat.notes.filter((n) => n.level !== "ok").length > 0 || compat.notes.length > 0 ? (
+      {compat.notes.length > 0 ? (
         <section className="card p-4">
           <h2 className="mb-2 font-semibold">Compatibility notes</h2>
           <ul className="space-y-1.5 text-sm">

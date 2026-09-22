@@ -1,9 +1,7 @@
 import { mkdir, writeFile } from "fs/promises";
 import path from "path";
-import { PrismaClient } from "@prisma/client";
 import { productCardSvg } from "../lib/product-card";
-
-const prisma = new PrismaClient();
+import { saveCatalog, type CatalogProduct } from "../lib/catalog";
 
 type Spec = Record<string, unknown>;
 
@@ -253,18 +251,10 @@ const products: SeedProduct[] = [
 ];
 
 async function main() {
-  await prisma.listItem.deleteMany();
-  await prisma.buildList.deleteMany();
-  await prisma.offer.deleteMany();
-  await prisma.product.deleteMany();
-  await prisma.shop.deleteMany();
-  await prisma.category.deleteMany();
-
-  await prisma.category.createMany({ data: categories });
-  await prisma.shop.createMany({ data: shops });
-
   const productDir = path.join(process.cwd(), "public", "products");
   await mkdir(productDir, { recursive: true });
+
+  const catalogProducts: CatalogProduct[] = [];
 
   for (const product of products) {
     const specLine = [
@@ -294,36 +284,35 @@ async function main() {
       "utf8",
     );
 
-    await prisma.product.create({
-      data: {
-        id: product.id,
-        slug: product.slug,
-        name: product.name,
-        brand: product.brand,
-        mpn: product.mpn,
-        imageUrl: `/products/${product.id}.svg`,
-        spec: JSON.stringify(product.spec),
-        categoryId: product.categoryId,
-        offers: {
-          create: shops.map((shop, index) => ({
-            id: `${product.id}-${shop.id}`,
-            shopId: shop.id,
-            priceCents: Math.round(product.prices[index] / USD_RATE),
-            inStock: !(index === 2 && product.id.endsWith("x3d")),
-            url: `https://example.com/${shop.slug}/${product.slug}`,
-          })),
-        },
-      },
+    catalogProducts.push({
+      id: product.id,
+      slug: product.slug,
+      name: product.name,
+      brand: product.brand,
+      mpn: product.mpn,
+      imageUrl: `/products/${product.id}.svg`,
+      spec: JSON.stringify(product.spec),
+      categoryId: product.categoryId,
+      offers: shops.map((shop, index) => ({
+        id: `${product.id}-${shop.id}`,
+        shopId: shop.id,
+        priceCents: Math.round(product.prices[index] / USD_RATE),
+        inStock: !(index === 2 && product.id.endsWith("x3d")),
+        url: `https://example.com/${shop.slug}/${product.slug}`,
+      })),
     });
   }
 
-  console.log(`Seeded ${products.length} products across ${categories.length} categories.`);
+  saveCatalog({
+    categories,
+    shops,
+    products: catalogProducts,
+  });
+
+  console.log(`Wrote data/catalog.json — ${catalogProducts.length} products across ${categories.length} categories.`);
 }
 
-main()
-  .then(() => prisma.$disconnect())
-  .catch(async (error) => {
-    console.error(error);
-    await prisma.$disconnect();
-    process.exit(1);
-  });
+main().catch((error) => {
+  console.error(error);
+  process.exit(1);
+});

@@ -9,7 +9,7 @@
  */
 import { unlink } from "fs/promises";
 import path from "path";
-import { prisma } from "../lib/prisma";
+import { invalidateCatalogCache, loadCatalog, saveCatalog } from "../lib/catalog";
 import { parseSpec, type ProductSpec } from "../lib/types";
 
 const UA = "PartsBench/1.0 (PC builder demo; data enrichment)";
@@ -147,7 +147,8 @@ async function removeIfExists(file: string) {
 }
 
 async function main() {
-  const products = await prisma.product.findMany({ orderBy: { name: "asc" } });
+  const catalog = loadCatalog();
+  const products = [...catalog.products].sort((a, b) => a.name.localeCompare(b.name));
   console.log(
     `Cleaning up + enriching ${products.length} products (Wikidata for CPUs/GPUs, live Wikipedia for OS/peripherals)…`,
   );
@@ -216,23 +217,19 @@ async function main() {
     removedImages += 1;
 
     // Always use the honest, category-accurate placeholder card.
-    const imageUrl = `/products/${product.id}.svg`;
-
-    await prisma.product.update({
-      where: { id: product.id },
-      data: { spec: JSON.stringify(spec), imageUrl },
-    });
+    product.imageUrl = `/products/${product.id}.svg`;
+    product.spec = JSON.stringify(spec);
   }
+
+  saveCatalog(catalog);
+  invalidateCatalogCache();
 
   console.log(
     `Done. Live summaries — Wikidata: ${wikiHits}, Wikipedia: ${wikipediaHits}; spec-derived fallback: ${specHits}. Reset ${removedImages} products to placeholder cards.`,
   );
 }
 
-main()
-  .then(() => prisma.$disconnect())
-  .catch(async (e) => {
-    console.error(e);
-    await prisma.$disconnect();
-    process.exit(1);
-  });
+main().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

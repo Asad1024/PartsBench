@@ -1,4 +1,8 @@
-import { prisma } from "./prisma";
+import {
+  invalidateCatalogCache,
+  loadCatalog,
+  saveCatalog,
+} from "./catalog";
 import { parseOfferCsv, type OfferRow } from "./csv";
 
 function slugify(value: string) {
@@ -12,6 +16,7 @@ function rowId() {
 export async function importOfferRows(rows: OfferRow[]) {
   let updated = 0;
   const errors: string[] = [];
+  const catalog = loadCatalog();
 
   for (const [index, row] of rows.entries()) {
     if (!row.shop || !row.price) {
@@ -20,9 +25,9 @@ export async function importOfferRows(rows: OfferRow[]) {
     }
 
     const product = row.slug
-      ? await prisma.product.findUnique({ where: { slug: row.slug } })
+      ? catalog.products.find((p) => p.slug === row.slug)
       : row.mpn
-        ? await prisma.product.findFirst({ where: { mpn: row.mpn } })
+        ? catalog.products.find((p) => p.mpn === row.mpn)
         : null;
 
     if (!product) {
@@ -31,31 +36,35 @@ export async function importOfferRows(rows: OfferRow[]) {
     }
 
     const shopSlug = slugify(row.shop);
-    const shop = await prisma.shop.upsert({
-      where: { slug: shopSlug },
-      update: { name: row.shop },
-      create: { id: shopSlug, slug: shopSlug, name: row.shop },
-    });
+    let shop = catalog.shops.find((s) => s.slug === shopSlug);
+    if (!shop) {
+      shop = { id: shopSlug, slug: shopSlug, name: row.shop };
+      catalog.shops.push(shop);
+    } else {
+      shop.name = row.shop;
+    }
 
-    await prisma.offer.upsert({
-      where: { productId_shopId: { productId: product.id, shopId: shop.id } },
-      update: {
-        priceCents: Math.round(row.price * 100),
-        inStock: row.inStock,
-        url: row.url || `https://example.com/${shop.slug}/${product.slug}`,
-      },
-      create: {
+    const priceCents = Math.round(row.price * 100);
+    const url = row.url || `https://example.com/${shop.slug}/${product.slug}`;
+    const existing = product.offers.find((o) => o.shopId === shop!.id);
+    if (existing) {
+      existing.priceCents = priceCents;
+      existing.inStock = row.inStock;
+      existing.url = url;
+    } else {
+      product.offers.push({
         id: rowId(),
-        productId: product.id,
         shopId: shop.id,
-        priceCents: Math.round(row.price * 100),
+        priceCents,
         inStock: row.inStock,
-        url: row.url || `https://example.com/${shop.slug}/${product.slug}`,
-      },
-    });
+        url,
+      });
+    }
     updated += 1;
   }
 
+  saveCatalog(catalog);
+  invalidateCatalogCache();
   return { updated, errors };
 }
 
